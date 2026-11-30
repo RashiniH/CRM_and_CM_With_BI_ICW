@@ -1,0 +1,10 @@
+Ticker,Valid_Weekly_Returns,Reason
+FDXF,0,No adjusted closing-price history; No positive-volume trading observations; Only 0 valid benchmark-aligned weekly returns; minimum 104; Below 20% valid benchmark-aligned weekly-return coverage
+GEV,39,Only 39 valid benchmark-aligned weekly returns; minimum 104; Below 20% valid benchmark-aligned weekly-return coverage
+HONA,0,No adjusted closing-price history; No positive-volume trading observations; Only 0 valid benchmark-aligned weekly returns; minimum 104; Below 20% valid benchmark-aligned weekly-return coverage
+Q,0,No adjusted closing-price history; No positive-volume trading observations; Only 0 valid benchmark-aligned weekly returns; minimum 104; Below 20% valid benchmark-aligned weekly-return coverage
+RDDT,40,Only 40 valid benchmark-aligned weekly returns; minimum 104; Below 20% valid benchmark-aligned weekly-return coverage
+SNDK,0,No adjusted closing-price history; No positive-volume trading observations; Only 0 valid benchmark-aligned weekly returns; minimum 104; Below 20% valid benchmark-aligned weekly-return coverage
+SOLV,39,Only 39 valid benchmark-aligned weekly returns; minimum 104; Below 20% valid benchmark-aligned weekly-return coverage
+VLTO,64,Only 64 valid benchmark-aligned weekly returns; minimum 104
+VYLR,0,No adjusted closing-price history; No positive-volume trading observations; Only 0 valid benchmark-aligned weekly returns; minimum 104; Below 20% valid benchmark-aligned weekly-return coverage

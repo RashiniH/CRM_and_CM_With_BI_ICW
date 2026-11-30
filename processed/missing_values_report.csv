@@ -1,0 +1,4015 @@
+Field,Ticker,Missing_Count,Missing_Percentage
+Adj Close,A,0,0.0
+Adj Close,AAPL,0,0.0
+Adj Close,ABBV,0,0.0
+Adj Close,ABNB,0,0.0
+Adj Close,ABT,0,0.0
+Adj Close,ACGL,0,0.0
+Adj Close,ACN,0,0.0
+Adj Close,ADBE,0,0.0
+Adj Close,ADI,0,0.0
+Adj Close,ADM,0,0.0
+Adj Close,ADP,0,0.0
+Adj Close,ADSK,0,0.0
+Adj Close,AEE,0,0.0
+Adj Close,AEP,0,0.0
+Adj Close,AES,0,0.0
+Adj Close,AFL,0,0.0
+Adj Close,AIG,0,0.0
+Adj Close,AIZ,0,0.0
+Adj Close,AJG,0,0.0
+Adj Close,AKAM,0,0.0
+Adj Close,ALB,0,0.0
+Adj Close,ALGN,0,0.0
+Adj Close,ALL,0,0.0
+Adj Close,ALLE,0,0.0
+Adj Close,AMAT,0,0.0
+Adj Close,AMCR,0,0.0
+Adj Close,AMD,0,0.0
+Adj Close,AME,0,0.0
+Adj Close,AMGN,0,0.0
+Adj Close,AMP,0,0.0
+Adj Close,AMT,0,0.0
+Adj Close,AMZN,0,0.0
+Adj Close,ANET,0,0.0
+Adj Close,AON,0,0.0
+Adj Close,AOS,0,0.0
+Adj Close,APA,0,0.0
+Adj Close,APD,0,0.0
+Adj Close,APH,0,0.0
+Adj Close,APO,0,0.0
+Adj Close,APP,70,6.97
+Adj Close,APTV,0,0.0
+Adj Close,ARE,0,0.0
+Adj Close,ARES,0,0.0
+Adj Close,ATO,0,0.0
+Adj Close,AVGO,0,0.0
+Adj Close,AVY,0,0.0
+Adj Close,AWK,0,0.0
+Adj Close,AXON,0,0.0
+Adj Close,AXP,0,0.0
+Adj Close,AZO,0,0.0
+Adj Close,BA,0,0.0
+Adj Close,BAC,0,0.0
+Adj Close,BALL,0,0.0
+Adj Close,BAX,0,0.0
+Adj Close,BBY,0,0.0
+Adj Close,BDX,0,0.0
+Adj Close,BE,0,0.0
+Adj Close,BEN,0,0.0
+Adj Close,BF-B,0,0.0
+Adj Close,BG,0,0.0
+Adj Close,BIIB,0,0.0
+Adj Close,BKNG,0,0.0
+Adj Close,BKR,0,0.0
+Adj Close,BLK,0,0.0
+Adj Close,BMY,0,0.0
+Adj Close,BNY,0,0.0
+Adj Close,BR,0,0.0
+Adj Close,BRK-B,0,0.0
+Adj Close,BRO,0,0.0
+Adj Close,BSX,0,0.0
+Adj Close,BX,0,0.0
+Adj Close,BXP,0,0.0
+Adj Close,C,0,0.0
+Adj Close,CAH,0,0.0
+Adj Close,CARR,0,0.0
+Adj Close,CASY,0,0.0
+Adj Close,CAT,0,0.0
+Adj Close,CB,0,0.0
+Adj Close,CBOE,0,0.0
+Adj Close,CBRE,0,0.0
+Adj Close,CCI,0,0.0
+Adj Close,CCL,0,0.0
+Adj Close,CDNS,0,0.0
+Adj Close,CDW,0,0.0
+Adj Close,CEG,263,26.17
+Adj Close,CF,0,0.0
+Adj Close,CFG,0,0.0
+Adj Close,CHD,0,0.0
+Adj Close,CHRW,0,0.0
+Adj Close,CHTR,0,0.0
+Adj Close,CI,0,0.0
+Adj Close,CIEN,0,0.0
+Adj Close,CINF,0,0.0
+Adj Close,CL,0,0.0
+Adj Close,CLX,0,0.0
+Adj Close,CMCSA,0,0.0
+Adj Close,CME,0,0.0
+Adj Close,CMG,0,0.0
+Adj Close,CMI,0,0.0
+Adj Close,CMS,0,0.0
+Adj Close,CNC,0,0.0
+Adj Close,CNP,0,0.0
+Adj Close,COF,0,0.0
+Adj Close,COHR,0,0.0
+Adj Close,COIN,69,6.87
+Adj Close,COO,0,0.0
+Adj Close,COP,0,0.0
+Adj Close,COR,0,0.0
+Adj Close,COST,0,0.0
+Adj Close,CPAY,0,0.0
+Adj Close,CPRT,0,0.0
+Adj Close,CPT,0,0.0
+Adj Close,CRH,0,0.0
+Adj Close,CRL,0,0.0
+Adj Close,CRM,0,0.0
+Adj Close,CRWD,0,0.0
+Adj Close,CSCO,0,0.0
+Adj Close,CSGP,0,0.0
+Adj Close,CSX,0,0.0
+Adj Close,CTAS,0,0.0
+Adj Close,CTSH,0,0.0
+Adj Close,CVNA,0,0.0
+Adj Close,CVS,0,0.0
+Adj Close,CVX,0,0.0
+Adj Close,D,0,0.0
+Adj Close,DAL,0,0.0
+Adj Close,DASH,0,0.0
+Adj Close,DD,0,0.0
+Adj Close,DDOG,0,0.0
+Adj Close,DE,0,0.0
+Adj Close,DECK,0,0.0
+Adj Close,DELL,0,0.0
+Adj Close,DG,0,0.0
+Adj Close,DGX,0,0.0
+Adj Close,DHI,0,0.0
+Adj Close,DHR,0,0.0
+Adj Close,DIS,0,0.0
+Adj Close,DLR,0,0.0
+Adj Close,DLTR,0,0.0
+Adj Close,DOC,0,0.0
+Adj Close,DOV,0,0.0
+Adj Close,DOW,0,0.0
+Adj Close,DPZ,0,0.0
+Adj Close,DRI,0,0.0
+Adj Close,DTE,0,0.0
+Adj Close,DUK,0,0.0
+Adj Close,DVA,0,0.0
+Adj Close,DVN,0,0.0
+Adj Close,DXCM,0,0.0
+Adj Close,EBAY,0,0.0
+Adj Close,ECHO,0,0.0
+Adj Close,ECL,0,0.0
+Adj Close,ED,0,0.0
+Adj Close,EFX,0,0.0
+Adj Close,EG,0,0.0
+Adj Close,EIX,0,0.0
+Adj Close,EL,0,0.0
+Adj Close,ELV,0,0.0
+Adj Close,EME,0,0.0
+Adj Close,EMR,0,0.0
+Adj Close,EOG,0,0.0
+Adj Close,EQIX,0,0.0
+Adj Close,EQT,0,0.0
+Adj Close,ERIE,0,0.0
+Adj Close,ES,0,0.0
+Adj Close,ESS,0,0.0
+Adj Close,ETN,0,0.0
+Adj Close,ETR,0,0.0
+Adj Close,EVRG,0,0.0
+Adj Close,EW,0,0.0
+Adj Close,EXC,0,0.0
+Adj Close,EXE,26,2.59
+Adj Close,EXPD,0,0.0
+Adj Close,EXPE,0,0.0
+Adj Close,EXR,0,0.0
+Adj Close,F,0,0.0
+Adj Close,FANG,0,0.0
+Adj Close,FAST,0,0.0
+Adj Close,FCX,0,0.0
+Adj Close,FDS,0,0.0
+Adj Close,FDX,0,0.0
+Adj Close,FDXF,1005,100.0
+Adj Close,FE,0,0.0
+Adj Close,FERG,0,0.0
+Adj Close,FFIV,0,0.0
+Adj Close,FICO,0,0.0
+Adj Close,FIS,0,0.0
+Adj Close,FISV,0,0.0
+Adj Close,FITB,0,0.0
+Adj Close,FIX,0,0.0
+Adj Close,FLEX,0,0.0
+Adj Close,FOX,0,0.0
+Adj Close,FOXA,0,0.0
+Adj Close,FRT,0,0.0
+Adj Close,FSLR,0,0.0
+Adj Close,FTNT,0,0.0
+Adj Close,FTV,0,0.0
+Adj Close,GD,0,0.0
+Adj Close,GDDY,0,0.0
+Adj Close,GE,0,0.0
+Adj Close,GEHC,492,48.96
+Adj Close,GEN,0,0.0
+Adj Close,GEV,812,80.8
+Adj Close,GILD,0,0.0
+Adj Close,GIS,0,0.0
+Adj Close,GL,0,0.0
+Adj Close,GLW,0,0.0
+Adj Close,GM,0,0.0
+Adj Close,GNRC,0,0.0
+Adj Close,GOOG,0,0.0
+Adj Close,GOOGL,0,0.0
+Adj Close,GPC,0,0.0
+Adj Close,GPN,0,0.0
+Adj Close,GRMN,0,0.0
+Adj Close,GS,0,0.0
+Adj Close,GWW,0,0.0
+Adj Close,HAL,0,0.0
+Adj Close,HAS,0,0.0
+Adj Close,HBAN,0,0.0
+Adj Close,HCA,0,0.0
+Adj Close,HD,0,0.0
+Adj Close,HIG,0,0.0
+Adj Close,HII,0,0.0
+Adj Close,HLT,0,0.0
+Adj Close,HON,0,0.0
+Adj Close,HONA,1005,100.0
+Adj Close,HOOD,143,14.23
+Adj Close,HPE,0,0.0
+Adj Close,HPQ,0,0.0
+Adj Close,HRL,0,0.0
+Adj Close,HSIC,0,0.0
+Adj Close,HST,0,0.0
+Adj Close,HSY,0,0.0
+Adj Close,HUBB,0,0.0
+Adj Close,HUM,0,0.0
+Adj Close,HWM,0,0.0
+Adj Close,IBKR,0,0.0
+Adj Close,IBM,0,0.0
+Adj Close,ICE,0,0.0
+Adj Close,IDXX,0,0.0
+Adj Close,IEX,0,0.0
+Adj Close,IFF,0,0.0
+Adj Close,ILMN,0,0.0
+Adj Close,INCY,0,0.0
+Adj Close,INTC,0,0.0
+Adj Close,INTU,0,0.0
+Adj Close,INVH,0,0.0
+Adj Close,IP,0,0.0
+Adj Close,IQV,0,0.0
+Adj Close,IR,0,0.0
+Adj Close,IRM,0,0.0
+Adj Close,ISRG,0,0.0
+Adj Close,IT,0,0.0
+Adj Close,ITW,0,0.0
+Adj Close,IVZ,0,0.0
+Adj Close,J,0,0.0
+Adj Close,JBHT,0,0.0
+Adj Close,JBL,0,0.0
+Adj Close,JCI,0,0.0
+Adj Close,JKHY,0,0.0
+Adj Close,JNJ,0,0.0
+Adj Close,JPM,0,0.0
+Adj Close,KDP,0,0.0
+Adj Close,KEY,0,0.0
+Adj Close,KEYS,0,0.0
+Adj Close,KHC,0,0.0
+Adj Close,KIM,0,0.0
+Adj Close,KKR,0,0.0
+Adj Close,KLAC,0,0.0
+Adj Close,KMB,0,0.0
+Adj Close,KMI,0,0.0
+Adj Close,KO,0,0.0
+Adj Close,KR,0,0.0
+Adj Close,L,0,0.0
+Adj Close,LDOS,0,0.0
+Adj Close,LEN,0,0.0
+Adj Close,LH,0,0.0
+Adj Close,LHX,0,0.0
+Adj Close,LII,0,0.0
+Adj Close,LIN,0,0.0
+Adj Close,LITE,0,0.0
+Adj Close,LLY,0,0.0
+Adj Close,LMT,0,0.0
+Adj Close,LNT,0,0.0
+Adj Close,LOW,0,0.0
+Adj Close,LRCX,0,0.0
+Adj Close,LULU,0,0.0
+Adj Close,LUV,0,0.0
+Adj Close,LVS,0,0.0
+Adj Close,LYB,0,0.0
+Adj Close,LYV,0,0.0
+Adj Close,MA,0,0.0
+Adj Close,MAA,0,0.0
+Adj Close,MAR,0,0.0
+Adj Close,MAS,0,0.0
+Adj Close,MCD,0,0.0
+Adj Close,MCHP,0,0.0
+Adj Close,MCK,0,0.0
+Adj Close,MCO,0,0.0
+Adj Close,MDLZ,0,0.0
+Adj Close,MDT,0,0.0
+Adj Close,MET,0,0.0
+Adj Close,META,0,0.0
+Adj Close,MGM,0,0.0
+Adj Close,MKC,0,0.0
+Adj Close,MLM,0,0.0
+Adj Close,MMM,0,0.0
+Adj Close,MNST,0,0.0
+Adj Close,MO,0,0.0
+Adj Close,MOS,0,0.0
+Adj Close,MPC,0,0.0
+Adj Close,MPWR,0,0.0
+Adj Close,MRK,0,0.0
+Adj Close,MRNA,0,0.0
+Adj Close,MRSH,0,0.0
+Adj Close,MRVL,0,0.0
+Adj Close,MS,0,0.0
+Adj Close,MSCI,0,0.0
+Adj Close,MSFT,0,0.0
+Adj Close,MSI,0,0.0
+Adj Close,MTB,0,0.0
+Adj Close,MTD,0,0.0
+Adj Close,MU,0,0.0
+Adj Close,NCLH,0,0.0
+Adj Close,NDAQ,0,0.0
+Adj Close,NDSN,0,0.0
+Adj Close,NEE,0,0.0
+Adj Close,NEM,0,0.0
+Adj Close,NFLX,0,0.0
+Adj Close,NI,0,0.0
+Adj Close,NKE,0,0.0
+Adj Close,NOC,0,0.0
+Adj Close,NOW,0,0.0
+Adj Close,NRG,0,0.0
+Adj Close,NSC,0,0.0
+Adj Close,NTAP,0,0.0
+Adj Close,NTRS,0,0.0
+Adj Close,NUE,0,0.0
+Adj Close,NVDA,0,0.0
+Adj Close,NVR,0,0.0
+Adj Close,NWS,0,0.0
+Adj Close,NWSA,0,0.0
+Adj Close,NXPI,0,0.0
+Adj Close,O,0,0.0
+Adj Close,ODFL,0,0.0
+Adj Close,OKE,0,0.0
+Adj Close,OKTA,0,0.0
+Adj Close,OMC,0,0.0
+Adj Close,ON,0,0.0
+Adj Close,ORCL,0,0.0
+Adj Close,ORLY,0,0.0
+Adj Close,OTIS,0,0.0
+Adj Close,OXY,0,0.0
+Adj Close,P,0,0.0
+Adj Close,PANW,0,0.0
+Adj Close,PAYX,0,0.0
+Adj Close,PCAR,0,0.0
+Adj Close,PCG,0,0.0
+Adj Close,PEG,0,0.0
+Adj Close,PEP,0,0.0
+Adj Close,PFE,0,0.0
+Adj Close,PFG,0,0.0
+Adj Close,PG,0,0.0
+Adj Close,PGR,0,0.0
+Adj Close,PH,0,0.0
+Adj Close,PHM,0,0.0
+Adj Close,PKG,0,0.0
+Adj Close,PLD,0,0.0
+Adj Close,PLTR,0,0.0
+Adj Close,PM,0,0.0
+Adj Close,PNC,0,0.0
+Adj Close,PNR,0,0.0
+Adj Close,PNW,0,0.0
+Adj Close,PODD,0,0.0
+Adj Close,PPG,0,0.0
+Adj Close,PPL,0,0.0
+Adj Close,PRU,0,0.0
+Adj Close,PSA,0,0.0
+Adj Close,PSX,0,0.0
+Adj Close,PTC,0,0.0
+Adj Close,PWR,0,0.0
+Adj Close,PYPL,0,0.0
+Adj Close,Q,1005,100.0
+Adj Close,QCOM,0,0.0
+Adj Close,RCL,0,0.0
+Adj Close,RDDT,808,80.4
+Adj Close,REG,0,0.0
+Adj Close,REGN,0,0.0
+Adj Close,RF,0,0.0
+Adj Close,RJF,0,0.0
+Adj Close,RL,0,0.0
+Adj Close,RMD,0,0.0
+Adj Close,ROK,0,0.0
+Adj Close,ROL,0,0.0
+Adj Close,ROP,0,0.0
+Adj Close,ROST,0,0.0
+Adj Close,RSG,0,0.0
+Adj Close,RTX,0,0.0
+Adj Close,RVTY,0,0.0
+Adj Close,SBAC,0,0.0
+Adj Close,SBUX,0,0.0
+Adj Close,SCHW,0,0.0
+Adj Close,SHW,0,0.0
+Adj Close,SJM,0,0.0
+Adj Close,SKYD,0,0.0
+Adj Close,SLB,0,0.0
+Adj Close,SMCI,0,0.0
+Adj Close,SNA,0,0.0
+Adj Close,SNDK,1005,100.0
+Adj Close,SNPS,0,0.0
+Adj Close,SO,0,0.0
+Adj Close,SOLV,811,80.7
+Adj Close,SPG,0,0.0
+Adj Close,SPGI,0,0.0
+Adj Close,SRE,0,0.0
+Adj Close,STE,0,0.0
+Adj Close,STLD,0,0.0
+Adj Close,STT,0,0.0
+Adj Close,STX,0,0.0
+Adj Close,STZ,0,0.0
+Adj Close,SW,0,0.0
+Adj Close,SWK,0,0.0
+Adj Close,SWKS,0,0.0
+Adj Close,SYF,0,0.0
+Adj Close,SYK,0,0.0
+Adj Close,SYY,0,0.0
+Adj Close,T,0,0.0
+Adj Close,TDG,0,0.0
+Adj Close,TDY,0,0.0
+Adj Close,TECH,0,0.0
+Adj Close,TEL,0,0.0
+Adj Close,TER,0,0.0
+Adj Close,TFC,0,0.0
+Adj Close,TGT,0,0.0
+Adj Close,TJX,0,0.0
+Adj Close,TKO,0,0.0
+Adj Close,TMO,0,0.0
+Adj Close,TMUS,0,0.0
+Adj Close,TPL,0,0.0
+Adj Close,TPR,0,0.0
+Adj Close,TRGP,0,0.0
+Adj Close,TRMB,0,0.0
+Adj Close,TROW,0,0.0
+Adj Close,TRV,0,0.0
+Adj Close,TSCO,0,0.0
+Adj Close,TSLA,0,0.0
+Adj Close,TSN,0,0.0
+Adj Close,TT,0,0.0
+Adj Close,TTWO,0,0.0
+Adj Close,TWLO,0,0.0
+Adj Close,TXN,0,0.0
+Adj Close,TXT,0,0.0
+Adj Close,TYL,0,0.0
+Adj Close,UAL,0,0.0
+Adj Close,UBER,0,0.0
+Adj Close,UDR,0,0.0
+Adj Close,UHS,0,0.0
+Adj Close,ULTA,0,0.0
+Adj Close,UNH,0,0.0
+Adj Close,UNP,0,0.0
+Adj Close,UPS,0,0.0
+Adj Close,URI,0,0.0
+Adj Close,USB,0,0.0
+Adj Close,V,0,0.0
+Adj Close,VEEV,0,0.0
+Adj Close,VICI,0,0.0
+Adj Close,VLO,0,0.0
+Adj Close,VLTO,692,68.86
+Adj Close,VMC,0,0.0
+Adj Close,VMRK,0,0.0
+Adj Close,VRSK,0,0.0
+Adj Close,VRSN,0,0.0
+Adj Close,VRT,0,0.0
+Adj Close,VRTX,0,0.0
+Adj Close,VST,0,0.0
+Adj Close,VTR,0,0.0
+Adj Close,VTRS,0,0.0
+Adj Close,VYLR,1005,100.0
+Adj Close,VZ,0,0.0
+Adj Close,WAB,0,0.0
+Adj Close,WAT,0,0.0
+Adj Close,WDAY,0,0.0
+Adj Close,WDC,0,0.0
+Adj Close,WEC,0,0.0
+Adj Close,WELL,0,0.0
+Adj Close,WFC,0,0.0
+Adj Close,WM,0,0.0
+Adj Close,WMB,0,0.0
+Adj Close,WMT,0,0.0
+Adj Close,WRB,0,0.0
+Adj Close,WSM,0,0.0
+Adj Close,WST,0,0.0
+Adj Close,WTW,0,0.0
+Adj Close,WY,0,0.0
+Adj Close,WYNN,0,0.0
+Adj Close,XEL,0,0.0
+Adj Close,XOM,0,0.0
+Adj Close,XYL,0,0.0
+Adj Close,XYZ,0,0.0
+Adj Close,YUM,0,0.0
+Adj Close,ZBH,0,0.0
+Adj Close,ZBRA,0,0.0
+Adj Close,ZTS,0,0.0
+Close,A,0,0.0
+Close,AAPL,0,0.0
+Close,ABBV,0,0.0
+Close,ABNB,0,0.0
+Close,ABT,0,0.0
+Close,ACGL,0,0.0
+Close,ACN,0,0.0
+Close,ADBE,0,0.0
+Close,ADI,0,0.0
+Close,ADM,0,0.0
+Close,ADP,0,0.0
+Close,ADSK,0,0.0
+Close,AEE,0,0.0
+Close,AEP,0,0.0
+Close,AES,0,0.0
+Close,AFL,0,0.0
+Close,AIG,0,0.0
+Close,AIZ,0,0.0
+Close,AJG,0,0.0
+Close,AKAM,0,0.0
+Close,ALB,0,0.0
+Close,ALGN,0,0.0
+Close,ALL,0,0.0
+Close,ALLE,0,0.0
+Close,AMAT,0,0.0
+Close,AMCR,0,0.0
+Close,AMD,0,0.0
+Close,AME,0,0.0
+Close,AMGN,0,0.0
+Close,AMP,0,0.0
+Close,AMT,0,0.0
+Close,AMZN,0,0.0
+Close,ANET,0,0.0
+Close,AON,0,0.0
+Close,AOS,0,0.0
+Close,APA,0,0.0
+Close,APD,0,0.0
+Close,APH,0,0.0
+Close,APO,0,0.0
+Close,APP,70,6.97
+Close,APTV,0,0.0
+Close,ARE,0,0.0
+Close,ARES,0,0.0
+Close,ATO,0,0.0
+Close,AVGO,0,0.0
+Close,AVY,0,0.0
+Close,AWK,0,0.0
+Close,AXON,0,0.0
+Close,AXP,0,0.0
+Close,AZO,0,0.0
+Close,BA,0,0.0
+Close,BAC,0,0.0
+Close,BALL,0,0.0
+Close,BAX,0,0.0
+Close,BBY,0,0.0
+Close,BDX,0,0.0
+Close,BE,0,0.0
+Close,BEN,0,0.0
+Close,BF-B,0,0.0
+Close,BG,0,0.0
+Close,BIIB,0,0.0
+Close,BKNG,0,0.0
+Close,BKR,0,0.0
+Close,BLK,0,0.0
+Close,BMY,0,0.0
+Close,BNY,0,0.0
+Close,BR,0,0.0
+Close,BRK-B,0,0.0
+Close,BRO,0,0.0
+Close,BSX,0,0.0
+Close,BX,0,0.0
+Close,BXP,0,0.0
+Close,C,0,0.0
+Close,CAH,0,0.0
+Close,CARR,0,0.0
+Close,CASY,0,0.0
+Close,CAT,0,0.0
+Close,CB,0,0.0
+Close,CBOE,0,0.0
+Close,CBRE,0,0.0
+Close,CCI,0,0.0
+Close,CCL,0,0.0
+Close,CDNS,0,0.0
+Close,CDW,0,0.0
+Close,CEG,263,26.17
+Close,CF,0,0.0
+Close,CFG,0,0.0
+Close,CHD,0,0.0
+Close,CHRW,0,0.0
+Close,CHTR,0,0.0
+Close,CI,0,0.0
+Close,CIEN,0,0.0
+Close,CINF,0,0.0
+Close,CL,0,0.0
+Close,CLX,0,0.0
+Close,CMCSA,0,0.0
+Close,CME,0,0.0
+Close,CMG,0,0.0
+Close,CMI,0,0.0
+Close,CMS,0,0.0
+Close,CNC,0,0.0
+Close,CNP,0,0.0
+Close,COF,0,0.0
+Close,COHR,0,0.0
+Close,COIN,69,6.87
+Close,COO,0,0.0
+Close,COP,0,0.0
+Close,COR,0,0.0
+Close,COST,0,0.0
+Close,CPAY,0,0.0
+Close,CPRT,0,0.0
+Close,CPT,0,0.0
+Close,CRH,0,0.0
+Close,CRL,0,0.0
+Close,CRM,0,0.0
+Close,CRWD,0,0.0
+Close,CSCO,0,0.0
+Close,CSGP,0,0.0
+Close,CSX,0,0.0
+Close,CTAS,0,0.0
+Close,CTSH,0,0.0
+Close,CVNA,0,0.0
+Close,CVS,0,0.0
+Close,CVX,0,0.0
+Close,D,0,0.0
+Close,DAL,0,0.0
+Close,DASH,0,0.0
+Close,DD,0,0.0
+Close,DDOG,0,0.0
+Close,DE,0,0.0
+Close,DECK,0,0.0
+Close,DELL,0,0.0
+Close,DG,0,0.0
+Close,DGX,0,0.0
+Close,DHI,0,0.0
+Close,DHR,0,0.0
+Close,DIS,0,0.0
+Close,DLR,0,0.0
+Close,DLTR,0,0.0
+Close,DOC,0,0.0
+Close,DOV,0,0.0
+Close,DOW,0,0.0
+Close,DPZ,0,0.0
+Close,DRI,0,0.0
+Close,DTE,0,0.0
+Close,DUK,0,0.0
+Close,DVA,0,0.0
+Close,DVN,0,0.0
+Close,DXCM,0,0.0
+Close,EBAY,0,0.0
+Close,ECHO,0,0.0
+Close,ECL,0,0.0
+Close,ED,0,0.0
+Close,EFX,0,0.0
+Close,EG,0,0.0
+Close,EIX,0,0.0
+Close,EL,0,0.0
+Close,ELV,0,0.0
+Close,EME,0,0.0
+Close,EMR,0,0.0
+Close,EOG,0,0.0
+Close,EQIX,0,0.0
+Close,EQT,0,0.0
+Close,ERIE,0,0.0
+Close,ES,0,0.0
+Close,ESS,0,0.0
+Close,ETN,0,0.0
+Close,ETR,0,0.0
+Close,EVRG,0,0.0
+Close,EW,0,0.0
+Close,EXC,0,0.0
+Close,EXE,26,2.59
+Close,EXPD,0,0.0
+Close,EXPE,0,0.0
+Close,EXR,0,0.0
+Close,F,0,0.0
+Close,FANG,0,0.0
+Close,FAST,0,0.0
+Close,FCX,0,0.0
+Close,FDS,0,0.0
+Close,FDX,0,0.0
+Close,FDXF,1005,100.0
+Close,FE,0,0.0
+Close,FERG,0,0.0
+Close,FFIV,0,0.0
+Close,FICO,0,0.0
+Close,FIS,0,0.0
+Close,FISV,0,0.0
+Close,FITB,0,0.0
+Close,FIX,0,0.0
+Close,FLEX,0,0.0
+Close,FOX,0,0.0
+Close,FOXA,0,0.0
+Close,FRT,0,0.0
+Close,FSLR,0,0.0
+Close,FTNT,0,0.0
+Close,FTV,0,0.0
+Close,GD,0,0.0
+Close,GDDY,0,0.0
+Close,GE,0,0.0
+Close,GEHC,492,48.96
+Close,GEN,0,0.0
+Close,GEV,812,80.8
+Close,GILD,0,0.0
+Close,GIS,0,0.0
+Close,GL,0,0.0
+Close,GLW,0,0.0
+Close,GM,0,0.0
+Close,GNRC,0,0.0
+Close,GOOG,0,0.0
+Close,GOOGL,0,0.0
+Close,GPC,0,0.0
+Close,GPN,0,0.0
+Close,GRMN,0,0.0
+Close,GS,0,0.0
+Close,GWW,0,0.0
+Close,HAL,0,0.0
+Close,HAS,0,0.0
+Close,HBAN,0,0.0
+Close,HCA,0,0.0
+Close,HD,0,0.0
+Close,HIG,0,0.0
+Close,HII,0,0.0
+Close,HLT,0,0.0
+Close,HON,0,0.0
+Close,HONA,1005,100.0
+Close,HOOD,143,14.23
+Close,HPE,0,0.0
+Close,HPQ,0,0.0
+Close,HRL,0,0.0
+Close,HSIC,0,0.0
+Close,HST,0,0.0
+Close,HSY,0,0.0
+Close,HUBB,0,0.0
+Close,HUM,0,0.0
+Close,HWM,0,0.0
+Close,IBKR,0,0.0
+Close,IBM,0,0.0
+Close,ICE,0,0.0
+Close,IDXX,0,0.0
+Close,IEX,0,0.0
+Close,IFF,0,0.0
+Close,ILMN,0,0.0
+Close,INCY,0,0.0
+Close,INTC,0,0.0
+Close,INTU,0,0.0
+Close,INVH,0,0.0
+Close,IP,0,0.0
+Close,IQV,0,0.0
+Close,IR,0,0.0
+Close,IRM,0,0.0
+Close,ISRG,0,0.0
+Close,IT,0,0.0
+Close,ITW,0,0.0
+Close,IVZ,0,0.0
+Close,J,0,0.0
+Close,JBHT,0,0.0
+Close,JBL,0,0.0
+Close,JCI,0,0.0
+Close,JKHY,0,0.0
+Close,JNJ,0,0.0
+Close,JPM,0,0.0
+Close,KDP,0,0.0
+Close,KEY,0,0.0
+Close,KEYS,0,0.0
+Close,KHC,0,0.0
+Close,KIM,0,0.0
+Close,KKR,0,0.0
+Close,KLAC,0,0.0
+Close,KMB,0,0.0
+Close,KMI,0,0.0
+Close,KO,0,0.0
+Close,KR,0,0.0
+Close,L,0,0.0
+Close,LDOS,0,0.0
+Close,LEN,0,0.0
+Close,LH,0,0.0
+Close,LHX,0,0.0
+Close,LII,0,0.0
+Close,LIN,0,0.0
+Close,LITE,0,0.0
+Close,LLY,0,0.0
+Close,LMT,0,0.0
+Close,LNT,0,0.0
+Close,LOW,0,0.0
+Close,LRCX,0,0.0
+Close,LULU,0,0.0
+Close,LUV,0,0.0
+Close,LVS,0,0.0
+Close,LYB,0,0.0
+Close,LYV,0,0.0
+Close,MA,0,0.0
+Close,MAA,0,0.0
+Close,MAR,0,0.0
+Close,MAS,0,0.0
+Close,MCD,0,0.0
+Close,MCHP,0,0.0
+Close,MCK,0,0.0
+Close,MCO,0,0.0
+Close,MDLZ,0,0.0
+Close,MDT,0,0.0
+Close,MET,0,0.0
+Close,META,0,0.0
+Close,MGM,0,0.0
+Close,MKC,0,0.0
+Close,MLM,0,0.0
+Close,MMM,0,0.0
+Close,MNST,0,0.0
+Close,MO,0,0.0
+Close,MOS,0,0.0
+Close,MPC,0,0.0
+Close,MPWR,0,0.0
+Close,MRK,0,0.0
+Close,MRNA,0,0.0
+Close,MRSH,0,0.0
+Close,MRVL,0,0.0
+Close,MS,0,0.0
+Close,MSCI,0,0.0
+Close,MSFT,0,0.0
+Close,MSI,0,0.0
+Close,MTB,0,0.0
+Close,MTD,0,0.0
+Close,MU,0,0.0
+Close,NCLH,0,0.0
+Close,NDAQ,0,0.0
+Close,NDSN,0,0.0
+Close,NEE,0,0.0
+Close,NEM,0,0.0
+Close,NFLX,0,0.0
+Close,NI,0,0.0
+Close,NKE,0,0.0
+Close,NOC,0,0.0
+Close,NOW,0,0.0
+Close,NRG,0,0.0
+Close,NSC,0,0.0
+Close,NTAP,0,0.0
+Close,NTRS,0,0.0
+Close,NUE,0,0.0
+Close,NVDA,0,0.0
+Close,NVR,0,0.0
+Close,NWS,0,0.0
+Close,NWSA,0,0.0
+Close,NXPI,0,0.0
+Close,O,0,0.0
+Close,ODFL,0,0.0
+Close,OKE,0,0.0
+Close,OKTA,0,0.0
+Close,OMC,0,0.0
+Close,ON,0,0.0
+Close,ORCL,0,0.0
+Close,ORLY,0,0.0
+Close,OTIS,0,0.0
+Close,OXY,0,0.0
+Close,P,0,0.0
+Close,PANW,0,0.0
+Close,PAYX,0,0.0
+Close,PCAR,0,0.0
+Close,PCG,0,0.0
+Close,PEG,0,0.0
+Close,PEP,0,0.0
+Close,PFE,0,0.0
+Close,PFG,0,0.0
+Close,PG,0,0.0
+Close,PGR,0,0.0
+Close,PH,0,0.0
+Close,PHM,0,0.0
+Close,PKG,0,0.0
+Close,PLD,0,0.0
+Close,PLTR,0,0.0
+Close,PM,0,0.0
+Close,PNC,0,0.0
+Close,PNR,0,0.0
+Close,PNW,0,0.0
+Close,PODD,0,0.0
+Close,PPG,0,0.0
+Close,PPL,0,0.0
+Close,PRU,0,0.0
+Close,PSA,0,0.0
+Close,PSX,0,0.0
+Close,PTC,0,0.0
+Close,PWR,0,0.0
+Close,PYPL,0,0.0
+Close,Q,1005,100.0
+Close,QCOM,0,0.0
+Close,RCL,0,0.0
+Close,RDDT,808,80.4
+Close,REG,0,0.0
+Close,REGN,0,0.0
+Close,RF,0,0.0
+Close,RJF,0,0.0
+Close,RL,0,0.0
+Close,RMD,0,0.0
+Close,ROK,0,0.0
+Close,ROL,0,0.0
+Close,ROP,0,0.0
+Close,ROST,0,0.0
+Close,RSG,0,0.0
+Close,RTX,0,0.0
+Close,RVTY,0,0.0
+Close,SBAC,0,0.0
+Close,SBUX,0,0.0
+Close,SCHW,0,0.0
+Close,SHW,0,0.0
+Close,SJM,0,0.0
+Close,SKYD,0,0.0
+Close,SLB,0,0.0
+Close,SMCI,0,0.0
+Close,SNA,0,0.0
+Close,SNDK,1005,100.0
+Close,SNPS,0,0.0
+Close,SO,0,0.0
+Close,SOLV,811,80.7
+Close,SPG,0,0.0
+Close,SPGI,0,0.0
+Close,SRE,0,0.0
+Close,STE,0,0.0
+Close,STLD,0,0.0
+Close,STT,0,0.0
+Close,STX,0,0.0
+Close,STZ,0,0.0
+Close,SW,0,0.0
+Close,SWK,0,0.0
+Close,SWKS,0,0.0
+Close,SYF,0,0.0
+Close,SYK,0,0.0
+Close,SYY,0,0.0
+Close,T,0,0.0
+Close,TDG,0,0.0
+Close,TDY,0,0.0
+Close,TECH,0,0.0
+Close,TEL,0,0.0
+Close,TER,0,0.0
+Close,TFC,0,0.0
+Close,TGT,0,0.0
+Close,TJX,0,0.0
+Close,TKO,0,0.0
+Close,TMO,0,0.0
+Close,TMUS,0,0.0
+Close,TPL,0,0.0
+Close,TPR,0,0.0
+Close,TRGP,0,0.0
+Close,TRMB,0,0.0
+Close,TROW,0,0.0
+Close,TRV,0,0.0
+Close,TSCO,0,0.0
+Close,TSLA,0,0.0
+Close,TSN,0,0.0
+Close,TT,0,0.0
+Close,TTWO,0,0.0
+Close,TWLO,0,0.0
+Close,TXN,0,0.0
+Close,TXT,0,0.0
+Close,TYL,0,0.0
+Close,UAL,0,0.0
+Close,UBER,0,0.0
+Close,UDR,0,0.0
+Close,UHS,0,0.0
+Close,ULTA,0,0.0
+Close,UNH,0,0.0
+Close,UNP,0,0.0
+Close,UPS,0,0.0
+Close,URI,0,0.0
+Close,USB,0,0.0
+Close,V,0,0.0
+Close,VEEV,0,0.0
+Close,VICI,0,0.0
+Close,VLO,0,0.0
+Close,VLTO,692,68.86
+Close,VMC,0,0.0
+Close,VMRK,0,0.0
+Close,VRSK,0,0.0
+Close,VRSN,0,0.0
+Close,VRT,0,0.0
+Close,VRTX,0,0.0
+Close,VST,0,0.0
+Close,VTR,0,0.0
+Close,VTRS,0,0.0
+Close,VYLR,1005,100.0
+Close,VZ,0,0.0
+Close,WAB,0,0.0
+Close,WAT,0,0.0
+Close,WDAY,0,0.0
+Close,WDC,0,0.0
+Close,WEC,0,0.0
+Close,WELL,0,0.0
+Close,WFC,0,0.0
+Close,WM,0,0.0
+Close,WMB,0,0.0
+Close,WMT,0,0.0
+Close,WRB,0,0.0
+Close,WSM,0,0.0
+Close,WST,0,0.0
+Close,WTW,0,0.0
+Close,WY,0,0.0
+Close,WYNN,0,0.0
+Close,XEL,0,0.0
+Close,XOM,0,0.0
+Close,XYL,0,0.0
+Close,XYZ,0,0.0
+Close,YUM,0,0.0
+Close,ZBH,0,0.0
+Close,ZBRA,0,0.0
+Close,ZTS,0,0.0
+Dividends,A,0,0.0
+Dividends,AAPL,0,0.0
+Dividends,ABBV,0,0.0
+Dividends,ABNB,0,0.0
+Dividends,ABT,0,0.0
+Dividends,ACGL,0,0.0
+Dividends,ACN,0,0.0
+Dividends,ADBE,0,0.0
+Dividends,ADI,0,0.0
+Dividends,ADM,0,0.0
+Dividends,ADP,0,0.0
+Dividends,ADSK,0,0.0
+Dividends,AEE,0,0.0
+Dividends,AEP,0,0.0
+Dividends,AES,0,0.0
+Dividends,AFL,0,0.0
+Dividends,AIG,0,0.0
+Dividends,AIZ,0,0.0
+Dividends,AJG,0,0.0
+Dividends,AKAM,0,0.0
+Dividends,ALB,0,0.0
+Dividends,ALGN,0,0.0
+Dividends,ALL,0,0.0
+Dividends,ALLE,0,0.0
+Dividends,AMAT,0,0.0
+Dividends,AMCR,0,0.0
+Dividends,AMD,0,0.0
+Dividends,AME,0,0.0
+Dividends,AMGN,0,0.0
+Dividends,AMP,0,0.0
+Dividends,AMT,0,0.0
+Dividends,AMZN,0,0.0
+Dividends,ANET,0,0.0
+Dividends,AON,0,0.0
+Dividends,AOS,0,0.0
+Dividends,APA,0,0.0
+Dividends,APD,0,0.0
+Dividends,APH,0,0.0
+Dividends,APO,0,0.0
+Dividends,APP,70,6.97
+Dividends,APTV,0,0.0
+Dividends,ARE,0,0.0
+Dividends,ARES,0,0.0
+Dividends,ATO,0,0.0
+Dividends,AVGO,0,0.0
+Dividends,AVY,0,0.0
+Dividends,AWK,0,0.0
+Dividends,AXON,0,0.0
+Dividends,AXP,0,0.0
+Dividends,AZO,0,0.0
+Dividends,BA,0,0.0
+Dividends,BAC,0,0.0
+Dividends,BALL,0,0.0
+Dividends,BAX,0,0.0
+Dividends,BBY,0,0.0
+Dividends,BDX,0,0.0
+Dividends,BE,0,0.0
+Dividends,BEN,0,0.0
+Dividends,BF-B,0,0.0
+Dividends,BG,0,0.0
+Dividends,BIIB,0,0.0
+Dividends,BKNG,0,0.0
+Dividends,BKR,0,0.0
+Dividends,BLK,0,0.0
+Dividends,BMY,0,0.0
+Dividends,BNY,0,0.0
+Dividends,BR,0,0.0
+Dividends,BRK-B,0,0.0
+Dividends,BRO,0,0.0
+Dividends,BSX,0,0.0
+Dividends,BX,0,0.0
+Dividends,BXP,0,0.0
+Dividends,C,0,0.0
+Dividends,CAH,0,0.0
+Dividends,CARR,0,0.0
+Dividends,CASY,0,0.0
+Dividends,CAT,0,0.0
+Dividends,CB,0,0.0
+Dividends,CBOE,0,0.0
+Dividends,CBRE,0,0.0
+Dividends,CCI,0,0.0
+Dividends,CCL,0,0.0
+Dividends,CDNS,0,0.0
+Dividends,CDW,0,0.0
+Dividends,CEG,263,26.17
+Dividends,CF,0,0.0
+Dividends,CFG,0,0.0
+Dividends,CHD,0,0.0
+Dividends,CHRW,0,0.0
+Dividends,CHTR,0,0.0
+Dividends,CI,0,0.0
+Dividends,CIEN,0,0.0
+Dividends,CINF,0,0.0
+Dividends,CL,0,0.0
+Dividends,CLX,0,0.0
+Dividends,CMCSA,0,0.0
+Dividends,CME,0,0.0
+Dividends,CMG,0,0.0
+Dividends,CMI,0,0.0
+Dividends,CMS,0,0.0
+Dividends,CNC,0,0.0
+Dividends,CNP,0,0.0
+Dividends,COF,0,0.0
+Dividends,COHR,0,0.0
+Dividends,COIN,69,6.87
+Dividends,COO,0,0.0
+Dividends,COP,0,0.0
+Dividends,COR,0,0.0
+Dividends,COST,0,0.0
+Dividends,CPAY,0,0.0
+Dividends,CPRT,0,0.0
+Dividends,CPT,0,0.0
+Dividends,CRH,0,0.0
+Dividends,CRL,0,0.0
+Dividends,CRM,0,0.0
+Dividends,CRWD,0,0.0
+Dividends,CSCO,0,0.0
+Dividends,CSGP,0,0.0
+Dividends,CSX,0,0.0
+Dividends,CTAS,0,0.0
+Dividends,CTSH,0,0.0
+Dividends,CVNA,0,0.0
+Dividends,CVS,0,0.0
+Dividends,CVX,0,0.0
+Dividends,D,0,0.0
+Dividends,DAL,0,0.0
+Dividends,DASH,0,0.0
+Dividends,DD,0,0.0
+Dividends,DDOG,0,0.0
+Dividends,DE,0,0.0
+Dividends,DECK,0,0.0
+Dividends,DELL,0,0.0
+Dividends,DG,0,0.0
+Dividends,DGX,0,0.0
+Dividends,DHI,0,0.0
+Dividends,DHR,0,0.0
+Dividends,DIS,0,0.0
+Dividends,DLR,0,0.0
+Dividends,DLTR,0,0.0
+Dividends,DOC,0,0.0
+Dividends,DOV,0,0.0
+Dividends,DOW,0,0.0
+Dividends,DPZ,0,0.0
+Dividends,DRI,0,0.0
+Dividends,DTE,0,0.0
+Dividends,DUK,0,0.0
+Dividends,DVA,0,0.0
+Dividends,DVN,0,0.0
+Dividends,DXCM,0,0.0
+Dividends,EBAY,0,0.0
+Dividends,ECHO,0,0.0
+Dividends,ECL,0,0.0
+Dividends,ED,0,0.0
+Dividends,EFX,0,0.0
+Dividends,EG,0,0.0
+Dividends,EIX,0,0.0
+Dividends,EL,0,0.0
+Dividends,ELV,0,0.0
+Dividends,EME,0,0.0
+Dividends,EMR,0,0.0
+Dividends,EOG,0,0.0
+Dividends,EQIX,0,0.0
+Dividends,EQT,0,0.0
+Dividends,ERIE,0,0.0
+Dividends,ES,0,0.0
+Dividends,ESS,0,0.0
+Dividends,ETN,0,0.0
+Dividends,ETR,0,0.0
+Dividends,EVRG,0,0.0
+Dividends,EW,0,0.0
+Dividends,EXC,0,0.0
+Dividends,EXE,26,2.59
+Dividends,EXPD,0,0.0
+Dividends,EXPE,0,0.0
+Dividends,EXR,0,0.0
+Dividends,F,0,0.0
+Dividends,FANG,0,0.0
+Dividends,FAST,0,0.0
+Dividends,FCX,0,0.0
+Dividends,FDS,0,0.0
+Dividends,FDX,0,0.0
+Dividends,FE,0,0.0
+Dividends,FERG,0,0.0
+Dividends,FFIV,0,0.0
+Dividends,FICO,0,0.0
+Dividends,FIS,0,0.0
+Dividends,FISV,0,0.0
+Dividends,FITB,0,0.0
+Dividends,FIX,0,0.0
+Dividends,FLEX,0,0.0
+Dividends,FOX,0,0.0
+Dividends,FOXA,0,0.0
+Dividends,FRT,0,0.0
+Dividends,FSLR,0,0.0
+Dividends,FTNT,0,0.0
+Dividends,FTV,0,0.0
+Dividends,GD,0,0.0
+Dividends,GDDY,0,0.0
+Dividends,GE,0,0.0
+Dividends,GEHC,492,48.96
+Dividends,GEN,0,0.0
+Dividends,GEV,812,80.8
+Dividends,GILD,0,0.0
+Dividends,GIS,0,0.0
+Dividends,GL,0,0.0
+Dividends,GLW,0,0.0
+Dividends,GM,0,0.0
+Dividends,GNRC,0,0.0
+Dividends,GOOG,0,0.0
+Dividends,GOOGL,0,0.0
+Dividends,GPC,0,0.0
+Dividends,GPN,0,0.0
+Dividends,GRMN,0,0.0
+Dividends,GS,0,0.0
+Dividends,GWW,0,0.0
+Dividends,HAL,0,0.0
+Dividends,HAS,0,0.0
+Dividends,HBAN,0,0.0
+Dividends,HCA,0,0.0
+Dividends,HD,0,0.0
+Dividends,HIG,0,0.0
+Dividends,HII,0,0.0
+Dividends,HLT,0,0.0
+Dividends,HON,0,0.0
+Dividends,HOOD,143,14.23
+Dividends,HPE,0,0.0
+Dividends,HPQ,0,0.0
+Dividends,HRL,0,0.0
+Dividends,HSIC,0,0.0
+Dividends,HST,0,0.0
+Dividends,HSY,0,0.0
+Dividends,HUBB,0,0.0
+Dividends,HUM,0,0.0
+Dividends,HWM,0,0.0
+Dividends,IBKR,0,0.0
+Dividends,IBM,0,0.0
+Dividends,ICE,0,0.0
+Dividends,IDXX,0,0.0
+Dividends,IEX,0,0.0
+Dividends,IFF,0,0.0
+Dividends,ILMN,0,0.0
+Dividends,INCY,0,0.0
+Dividends,INTC,0,0.0
+Dividends,INTU,0,0.0
+Dividends,INVH,0,0.0
+Dividends,IP,0,0.0
+Dividends,IQV,0,0.0
+Dividends,IR,0,0.0
+Dividends,IRM,0,0.0
+Dividends,ISRG,0,0.0
+Dividends,IT,0,0.0
+Dividends,ITW,0,0.0
+Dividends,IVZ,0,0.0
+Dividends,J,0,0.0
+Dividends,JBHT,0,0.0
+Dividends,JBL,0,0.0
+Dividends,JCI,0,0.0
+Dividends,JKHY,0,0.0
+Dividends,JNJ,0,0.0
+Dividends,JPM,0,0.0
+Dividends,KDP,0,0.0
+Dividends,KEY,0,0.0
+Dividends,KEYS,0,0.0
+Dividends,KHC,0,0.0
+Dividends,KIM,0,0.0
+Dividends,KKR,0,0.0
+Dividends,KLAC,0,0.0
+Dividends,KMB,0,0.0
+Dividends,KMI,0,0.0
+Dividends,KO,0,0.0
+Dividends,KR,0,0.0
+Dividends,L,0,0.0
+Dividends,LDOS,0,0.0
+Dividends,LEN,0,0.0
+Dividends,LH,0,0.0
+Dividends,LHX,0,0.0
+Dividends,LII,0,0.0
+Dividends,LIN,0,0.0
+Dividends,LITE,0,0.0
+Dividends,LLY,0,0.0
+Dividends,LMT,0,0.0
+Dividends,LNT,0,0.0
+Dividends,LOW,0,0.0
+Dividends,LRCX,0,0.0
+Dividends,LULU,0,0.0
+Dividends,LUV,0,0.0
+Dividends,LVS,0,0.0
+Dividends,LYB,0,0.0
+Dividends,LYV,0,0.0
+Dividends,MA,0,0.0
+Dividends,MAA,0,0.0
+Dividends,MAR,0,0.0
+Dividends,MAS,0,0.0
+Dividends,MCD,0,0.0
+Dividends,MCHP,0,0.0
+Dividends,MCK,0,0.0
+Dividends,MCO,0,0.0
+Dividends,MDLZ,0,0.0
+Dividends,MDT,0,0.0
+Dividends,MET,0,0.0
+Dividends,META,0,0.0
+Dividends,MGM,0,0.0
+Dividends,MKC,0,0.0
+Dividends,MLM,0,0.0
+Dividends,MMM,0,0.0
+Dividends,MNST,0,0.0
+Dividends,MO,0,0.0
+Dividends,MOS,0,0.0
+Dividends,MPC,0,0.0
+Dividends,MPWR,0,0.0
+Dividends,MRK,0,0.0
+Dividends,MRNA,0,0.0
+Dividends,MRSH,0,0.0
+Dividends,MRVL,0,0.0
+Dividends,MS,0,0.0
+Dividends,MSCI,0,0.0
+Dividends,MSFT,0,0.0
+Dividends,MSI,0,0.0
+Dividends,MTB,0,0.0
+Dividends,MTD,0,0.0
+Dividends,MU,0,0.0
+Dividends,NCLH,0,0.0
+Dividends,NDAQ,0,0.0
+Dividends,NDSN,0,0.0
+Dividends,NEE,0,0.0
+Dividends,NEM,0,0.0
+Dividends,NFLX,0,0.0
+Dividends,NI,0,0.0
+Dividends,NKE,0,0.0
+Dividends,NOC,0,0.0
+Dividends,NOW,0,0.0
+Dividends,NRG,0,0.0
+Dividends,NSC,0,0.0
+Dividends,NTAP,0,0.0
+Dividends,NTRS,0,0.0
+Dividends,NUE,0,0.0
+Dividends,NVDA,0,0.0
+Dividends,NVR,0,0.0
+Dividends,NWS,0,0.0
+Dividends,NWSA,0,0.0
+Dividends,NXPI,0,0.0
+Dividends,O,0,0.0
+Dividends,ODFL,0,0.0
+Dividends,OKE,0,0.0
+Dividends,OKTA,0,0.0
+Dividends,OMC,0,0.0
+Dividends,ON,0,0.0
+Dividends,ORCL,0,0.0
+Dividends,ORLY,0,0.0
+Dividends,OTIS,0,0.0
+Dividends,OXY,0,0.0
+Dividends,P,0,0.0
+Dividends,PANW,0,0.0
+Dividends,PAYX,0,0.0
+Dividends,PCAR,0,0.0
+Dividends,PCG,0,0.0
+Dividends,PEG,0,0.0
+Dividends,PEP,0,0.0
+Dividends,PFE,0,0.0
+Dividends,PFG,0,0.0
+Dividends,PG,0,0.0
+Dividends,PGR,0,0.0
+Dividends,PH,0,0.0
+Dividends,PHM,0,0.0
+Dividends,PKG,0,0.0
+Dividends,PLD,0,0.0
+Dividends,PLTR,0,0.0
+Dividends,PM,0,0.0
+Dividends,PNC,0,0.0
+Dividends,PNR,0,0.0
+Dividends,PNW,0,0.0
+Dividends,PODD,0,0.0
+Dividends,PPG,0,0.0
+Dividends,PPL,0,0.0
+Dividends,PRU,0,0.0
+Dividends,PSA,0,0.0
+Dividends,PSX,0,0.0
+Dividends,PTC,0,0.0
+Dividends,PWR,0,0.0
+Dividends,PYPL,0,0.0
+Dividends,QCOM,0,0.0
+Dividends,RCL,0,0.0
+Dividends,RDDT,808,80.4
+Dividends,REG,0,0.0
+Dividends,REGN,0,0.0
+Dividends,RF,0,0.0
+Dividends,RJF,0,0.0
+Dividends,RL,0,0.0
+Dividends,RMD,0,0.0
+Dividends,ROK,0,0.0
+Dividends,ROL,0,0.0
+Dividends,ROP,0,0.0
+Dividends,ROST,0,0.0
+Dividends,RSG,0,0.0
+Dividends,RTX,0,0.0
+Dividends,RVTY,0,0.0
+Dividends,SBAC,0,0.0
+Dividends,SBUX,0,0.0
+Dividends,SCHW,0,0.0
+Dividends,SHW,0,0.0
+Dividends,SJM,0,0.0
+Dividends,SKYD,0,0.0
+Dividends,SLB,0,0.0
+Dividends,SMCI,0,0.0
+Dividends,SNA,0,0.0
+Dividends,SNPS,0,0.0
+Dividends,SO,0,0.0
+Dividends,SOLV,811,80.7
+Dividends,SPG,0,0.0
+Dividends,SPGI,0,0.0
+Dividends,SRE,0,0.0
+Dividends,STE,0,0.0
+Dividends,STLD,0,0.0
+Dividends,STT,0,0.0
+Dividends,STX,0,0.0
+Dividends,STZ,0,0.0
+Dividends,SW,0,0.0
+Dividends,SWK,0,0.0
+Dividends,SWKS,0,0.0
+Dividends,SYF,0,0.0
+Dividends,SYK,0,0.0
+Dividends,SYY,0,0.0
+Dividends,T,0,0.0
+Dividends,TDG,0,0.0
+Dividends,TDY,0,0.0
+Dividends,TECH,0,0.0
+Dividends,TEL,0,0.0
+Dividends,TER,0,0.0
+Dividends,TFC,0,0.0
+Dividends,TGT,0,0.0
+Dividends,TJX,0,0.0
+Dividends,TKO,0,0.0
+Dividends,TMO,0,0.0
+Dividends,TMUS,0,0.0
+Dividends,TPL,0,0.0
+Dividends,TPR,0,0.0
+Dividends,TRGP,0,0.0
+Dividends,TRMB,0,0.0
+Dividends,TROW,0,0.0
+Dividends,TRV,0,0.0
+Dividends,TSCO,0,0.0
+Dividends,TSLA,0,0.0
+Dividends,TSN,0,0.0
+Dividends,TT,0,0.0
+Dividends,TTWO,0,0.0
+Dividends,TWLO,0,0.0
+Dividends,TXN,0,0.0
+Dividends,TXT,0,0.0
+Dividends,TYL,0,0.0
+Dividends,UAL,0,0.0
+Dividends,UBER,0,0.0
+Dividends,UDR,0,0.0
+Dividends,UHS,0,0.0
+Dividends,ULTA,0,0.0
+Dividends,UNH,0,0.0
+Dividends,UNP,0,0.0
+Dividends,UPS,0,0.0
+Dividends,URI,0,0.0
+Dividends,USB,0,0.0
+Dividends,V,0,0.0
+Dividends,VEEV,0,0.0
+Dividends,VICI,0,0.0
+Dividends,VLO,0,0.0
+Dividends,VLTO,692,68.86
+Dividends,VMC,0,0.0
+Dividends,VMRK,0,0.0
+Dividends,VRSK,0,0.0
+Dividends,VRSN,0,0.0
+Dividends,VRT,0,0.0
+Dividends,VRTX,0,0.0
+Dividends,VST,0,0.0
+Dividends,VTR,0,0.0
+Dividends,VTRS,0,0.0
+Dividends,VZ,0,0.0
+Dividends,WAB,0,0.0
+Dividends,WAT,0,0.0
+Dividends,WDAY,0,0.0
+Dividends,WDC,0,0.0
+Dividends,WEC,0,0.0
+Dividends,WELL,0,0.0
+Dividends,WFC,0,0.0
+Dividends,WM,0,0.0
+Dividends,WMB,0,0.0
+Dividends,WMT,0,0.0
+Dividends,WRB,0,0.0
+Dividends,WSM,0,0.0
+Dividends,WST,0,0.0
+Dividends,WTW,0,0.0
+Dividends,WY,0,0.0
+Dividends,WYNN,0,0.0
+Dividends,XEL,0,0.0
+Dividends,XOM,0,0.0
+Dividends,XYL,0,0.0
+Dividends,XYZ,0,0.0
+Dividends,YUM,0,0.0
+Dividends,ZBH,0,0.0
+Dividends,ZBRA,0,0.0
+Dividends,ZTS,0,0.0
+High,A,0,0.0
+High,AAPL,0,0.0
+High,ABBV,0,0.0
+High,ABNB,0,0.0
+High,ABT,0,0.0
+High,ACGL,0,0.0
+High,ACN,0,0.0
+High,ADBE,0,0.0
+High,ADI,0,0.0
+High,ADM,0,0.0
+High,ADP,0,0.0
+High,ADSK,0,0.0
+High,AEE,0,0.0
+High,AEP,0,0.0
+High,AES,0,0.0
+High,AFL,0,0.0
+High,AIG,0,0.0
+High,AIZ,0,0.0
+High,AJG,0,0.0
+High,AKAM,0,0.0
+High,ALB,0,0.0
+High,ALGN,0,0.0
+High,ALL,0,0.0
+High,ALLE,0,0.0
+High,AMAT,0,0.0
+High,AMCR,0,0.0
+High,AMD,0,0.0
+High,AME,0,0.0
+High,AMGN,0,0.0
+High,AMP,0,0.0
+High,AMT,0,0.0
+High,AMZN,0,0.0
+High,ANET,0,0.0
+High,AON,0,0.0
+High,AOS,0,0.0
+High,APA,0,0.0
+High,APD,0,0.0
+High,APH,0,0.0
+High,APO,0,0.0
+High,APP,70,6.97
+High,APTV,0,0.0
+High,ARE,0,0.0
+High,ARES,0,0.0
+High,ATO,0,0.0
+High,AVGO,0,0.0
+High,AVY,0,0.0
+High,AWK,0,0.0
+High,AXON,0,0.0
+High,AXP,0,0.0
+High,AZO,0,0.0
+High,BA,0,0.0
+High,BAC,0,0.0
+High,BALL,0,0.0
+High,BAX,0,0.0
+High,BBY,0,0.0
+High,BDX,0,0.0
+High,BE,0,0.0
+High,BEN,0,0.0
+High,BF-B,0,0.0
+High,BG,0,0.0
+High,BIIB,0,0.0
+High,BKNG,0,0.0
+High,BKR,0,0.0
+High,BLK,0,0.0
+High,BMY,0,0.0
+High,BNY,0,0.0
+High,BR,0,0.0
+High,BRK-B,0,0.0
+High,BRO,0,0.0
+High,BSX,0,0.0
+High,BX,0,0.0
+High,BXP,0,0.0
+High,C,0,0.0
+High,CAH,0,0.0
+High,CARR,0,0.0
+High,CASY,0,0.0
+High,CAT,0,0.0
+High,CB,0,0.0
+High,CBOE,0,0.0
+High,CBRE,0,0.0
+High,CCI,0,0.0
+High,CCL,0,0.0
+High,CDNS,0,0.0
+High,CDW,0,0.0
+High,CEG,263,26.17
+High,CF,0,0.0
+High,CFG,0,0.0
+High,CHD,0,0.0
+High,CHRW,0,0.0
+High,CHTR,0,0.0
+High,CI,0,0.0
+High,CIEN,0,0.0
+High,CINF,0,0.0
+High,CL,0,0.0
+High,CLX,0,0.0
+High,CMCSA,0,0.0
+High,CME,0,0.0
+High,CMG,0,0.0
+High,CMI,0,0.0
+High,CMS,0,0.0
+High,CNC,0,0.0
+High,CNP,0,0.0
+High,COF,0,0.0
+High,COHR,0,0.0
+High,COIN,69,6.87
+High,COO,0,0.0
+High,COP,0,0.0
+High,COR,0,0.0
+High,COST,0,0.0
+High,CPAY,0,0.0
+High,CPRT,0,0.0
+High,CPT,0,0.0
+High,CRH,0,0.0
+High,CRL,0,0.0
+High,CRM,0,0.0
+High,CRWD,0,0.0
+High,CSCO,0,0.0
+High,CSGP,0,0.0
+High,CSX,0,0.0
+High,CTAS,0,0.0
+High,CTSH,0,0.0
+High,CVNA,0,0.0
+High,CVS,0,0.0
+High,CVX,0,0.0
+High,D,0,0.0
+High,DAL,0,0.0
+High,DASH,0,0.0
+High,DD,0,0.0
+High,DDOG,0,0.0
+High,DE,0,0.0
+High,DECK,0,0.0
+High,DELL,0,0.0
+High,DG,0,0.0
+High,DGX,0,0.0
+High,DHI,0,0.0
+High,DHR,0,0.0
+High,DIS,0,0.0
+High,DLR,0,0.0
+High,DLTR,0,0.0
+High,DOC,0,0.0
+High,DOV,0,0.0
+High,DOW,0,0.0
+High,DPZ,0,0.0
+High,DRI,0,0.0
+High,DTE,0,0.0
+High,DUK,0,0.0
+High,DVA,0,0.0
+High,DVN,0,0.0
+High,DXCM,0,0.0
+High,EBAY,0,0.0
+High,ECHO,0,0.0
+High,ECL,0,0.0
+High,ED,0,0.0
+High,EFX,0,0.0
+High,EG,0,0.0
+High,EIX,0,0.0
+High,EL,0,0.0
+High,ELV,0,0.0
+High,EME,0,0.0
+High,EMR,0,0.0
+High,EOG,0,0.0
+High,EQIX,0,0.0
+High,EQT,0,0.0
+High,ERIE,0,0.0
+High,ES,0,0.0
+High,ESS,0,0.0
+High,ETN,0,0.0
+High,ETR,0,0.0
+High,EVRG,0,0.0
+High,EW,0,0.0
+High,EXC,0,0.0
+High,EXE,26,2.59
+High,EXPD,0,0.0
+High,EXPE,0,0.0
+High,EXR,0,0.0
+High,F,0,0.0
+High,FANG,0,0.0
+High,FAST,0,0.0
+High,FCX,0,0.0
+High,FDS,0,0.0
+High,FDX,0,0.0
+High,FDXF,1005,100.0
+High,FE,0,0.0
+High,FERG,0,0.0
+High,FFIV,0,0.0
+High,FICO,0,0.0
+High,FIS,0,0.0
+High,FISV,0,0.0
+High,FITB,0,0.0
+High,FIX,0,0.0
+High,FLEX,0,0.0
+High,FOX,0,0.0
+High,FOXA,0,0.0
+High,FRT,0,0.0
+High,FSLR,0,0.0
+High,FTNT,0,0.0
+High,FTV,0,0.0
+High,GD,0,0.0
+High,GDDY,0,0.0
+High,GE,0,0.0
+High,GEHC,492,48.96
+High,GEN,0,0.0
+High,GEV,812,80.8
+High,GILD,0,0.0
+High,GIS,0,0.0
+High,GL,0,0.0
+High,GLW,0,0.0
+High,GM,0,0.0
+High,GNRC,0,0.0
+High,GOOG,0,0.0
+High,GOOGL,0,0.0
+High,GPC,0,0.0
+High,GPN,0,0.0
+High,GRMN,0,0.0
+High,GS,0,0.0
+High,GWW,0,0.0
+High,HAL,0,0.0
+High,HAS,0,0.0
+High,HBAN,0,0.0
+High,HCA,0,0.0
+High,HD,0,0.0
+High,HIG,0,0.0
+High,HII,0,0.0
+High,HLT,0,0.0
+High,HON,0,0.0
+High,HONA,1005,100.0
+High,HOOD,143,14.23
+High,HPE,0,0.0
+High,HPQ,0,0.0
+High,HRL,0,0.0
+High,HSIC,0,0.0
+High,HST,0,0.0
+High,HSY,0,0.0
+High,HUBB,0,0.0
+High,HUM,0,0.0
+High,HWM,0,0.0
+High,IBKR,0,0.0
+High,IBM,0,0.0
+High,ICE,0,0.0
+High,IDXX,0,0.0
+High,IEX,0,0.0
+High,IFF,0,0.0
+High,ILMN,0,0.0
+High,INCY,0,0.0
+High,INTC,0,0.0
+High,INTU,0,0.0
+High,INVH,0,0.0
+High,IP,0,0.0
+High,IQV,0,0.0
+High,IR,0,0.0
+High,IRM,0,0.0
+High,ISRG,0,0.0
+High,IT,0,0.0
+High,ITW,0,0.0
+High,IVZ,0,0.0
+High,J,0,0.0
+High,JBHT,0,0.0
+High,JBL,0,0.0
+High,JCI,0,0.0
+High,JKHY,0,0.0
+High,JNJ,0,0.0
+High,JPM,0,0.0
+High,KDP,0,0.0
+High,KEY,0,0.0
+High,KEYS,0,0.0
+High,KHC,0,0.0
+High,KIM,0,0.0
+High,KKR,0,0.0
+High,KLAC,0,0.0
+High,KMB,0,0.0
+High,KMI,0,0.0
+High,KO,0,0.0
+High,KR,0,0.0
+High,L,0,0.0
+High,LDOS,0,0.0
+High,LEN,0,0.0
+High,LH,0,0.0
+High,LHX,0,0.0
+High,LII,0,0.0
+High,LIN,0,0.0
+High,LITE,0,0.0
+High,LLY,0,0.0
+High,LMT,0,0.0
+High,LNT,0,0.0
+High,LOW,0,0.0
+High,LRCX,0,0.0
+High,LULU,0,0.0
+High,LUV,0,0.0
+High,LVS,0,0.0
+High,LYB,0,0.0
+High,LYV,0,0.0
+High,MA,0,0.0
+High,MAA,0,0.0
+High,MAR,0,0.0
+High,MAS,0,0.0
+High,MCD,0,0.0
+High,MCHP,0,0.0
+High,MCK,0,0.0
+High,MCO,0,0.0
+High,MDLZ,0,0.0
+High,MDT,0,0.0
+High,MET,0,0.0
+High,META,0,0.0
+High,MGM,0,0.0
+High,MKC,0,0.0
+High,MLM,0,0.0
+High,MMM,0,0.0
+High,MNST,0,0.0
+High,MO,0,0.0
+High,MOS,0,0.0
+High,MPC,0,0.0
+High,MPWR,0,0.0
+High,MRK,0,0.0
+High,MRNA,0,0.0
+High,MRSH,0,0.0
+High,MRVL,0,0.0
+High,MS,0,0.0
+High,MSCI,0,0.0
+High,MSFT,0,0.0
+High,MSI,0,0.0
+High,MTB,0,0.0
+High,MTD,0,0.0
+High,MU,0,0.0
+High,NCLH,0,0.0
+High,NDAQ,0,0.0
+High,NDSN,0,0.0
+High,NEE,0,0.0
+High,NEM,0,0.0
+High,NFLX,0,0.0
+High,NI,0,0.0
+High,NKE,0,0.0
+High,NOC,0,0.0
+High,NOW,0,0.0
+High,NRG,0,0.0
+High,NSC,0,0.0
+High,NTAP,0,0.0
+High,NTRS,0,0.0
+High,NUE,0,0.0
+High,NVDA,0,0.0
+High,NVR,0,0.0
+High,NWS,0,0.0
+High,NWSA,0,0.0
+High,NXPI,0,0.0
+High,O,0,0.0
+High,ODFL,0,0.0
+High,OKE,0,0.0
+High,OKTA,0,0.0
+High,OMC,0,0.0
+High,ON,0,0.0
+High,ORCL,0,0.0
+High,ORLY,0,0.0
+High,OTIS,0,0.0
+High,OXY,0,0.0
+High,P,0,0.0
+High,PANW,0,0.0
+High,PAYX,0,0.0
+High,PCAR,0,0.0
+High,PCG,0,0.0
+High,PEG,0,0.0
+High,PEP,0,0.0
+High,PFE,0,0.0
+High,PFG,0,0.0
+High,PG,0,0.0
+High,PGR,0,0.0
+High,PH,0,0.0
+High,PHM,0,0.0
+High,PKG,0,0.0
+High,PLD,0,0.0
+High,PLTR,0,0.0
+High,PM,0,0.0
+High,PNC,0,0.0
+High,PNR,0,0.0
+High,PNW,0,0.0
+High,PODD,0,0.0
+High,PPG,0,0.0
+High,PPL,0,0.0
+High,PRU,0,0.0
+High,PSA,0,0.0
+High,PSX,0,0.0
+High,PTC,0,0.0
+High,PWR,0,0.0
+High,PYPL,0,0.0
+High,Q,1005,100.0
+High,QCOM,0,0.0
+High,RCL,0,0.0
+High,RDDT,808,80.4
+High,REG,0,0.0
+High,REGN,0,0.0
+High,RF,0,0.0
+High,RJF,0,0.0
+High,RL,0,0.0
+High,RMD,0,0.0
+High,ROK,0,0.0
+High,ROL,0,0.0
+High,ROP,0,0.0
+High,ROST,0,0.0
+High,RSG,0,0.0
+High,RTX,0,0.0
+High,RVTY,0,0.0
+High,SBAC,0,0.0
+High,SBUX,0,0.0
+High,SCHW,0,0.0
+High,SHW,0,0.0
+High,SJM,0,0.0
+High,SKYD,0,0.0
+High,SLB,0,0.0
+High,SMCI,0,0.0
+High,SNA,0,0.0
+High,SNDK,1005,100.0
+High,SNPS,0,0.0
+High,SO,0,0.0
+High,SOLV,811,80.7
+High,SPG,0,0.0
+High,SPGI,0,0.0
+High,SRE,0,0.0
+High,STE,0,0.0
+High,STLD,0,0.0
+High,STT,0,0.0
+High,STX,0,0.0
+High,STZ,0,0.0
+High,SW,0,0.0
+High,SWK,0,0.0
+High,SWKS,0,0.0
+High,SYF,0,0.0
+High,SYK,0,0.0
+High,SYY,0,0.0
+High,T,0,0.0
+High,TDG,0,0.0
+High,TDY,0,0.0
+High,TECH,0,0.0
+High,TEL,0,0.0
+High,TER,0,0.0
+High,TFC,0,0.0
+High,TGT,0,0.0
+High,TJX,0,0.0
+High,TKO,0,0.0
+High,TMO,0,0.0
+High,TMUS,0,0.0
+High,TPL,0,0.0
+High,TPR,0,0.0
+High,TRGP,0,0.0
+High,TRMB,0,0.0
+High,TROW,0,0.0
+High,TRV,0,0.0
+High,TSCO,0,0.0
+High,TSLA,0,0.0
+High,TSN,0,0.0
+High,TT,0,0.0
+High,TTWO,0,0.0
+High,TWLO,0,0.0
+High,TXN,0,0.0
+High,TXT,0,0.0
+High,TYL,0,0.0
+High,UAL,0,0.0
+High,UBER,0,0.0
+High,UDR,0,0.0
+High,UHS,0,0.0
+High,ULTA,0,0.0
+High,UNH,0,0.0
+High,UNP,0,0.0
+High,UPS,0,0.0
+High,URI,0,0.0
+High,USB,0,0.0
+High,V,0,0.0
+High,VEEV,0,0.0
+High,VICI,0,0.0
+High,VLO,0,0.0
+High,VLTO,692,68.86
+High,VMC,0,0.0
+High,VMRK,0,0.0
+High,VRSK,0,0.0
+High,VRSN,0,0.0
+High,VRT,0,0.0
+High,VRTX,0,0.0
+High,VST,0,0.0
+High,VTR,0,0.0
+High,VTRS,0,0.0
+High,VYLR,1005,100.0
+High,VZ,0,0.0
+High,WAB,0,0.0
+High,WAT,0,0.0
+High,WDAY,0,0.0
+High,WDC,0,0.0
+High,WEC,0,0.0
+High,WELL,0,0.0
+High,WFC,0,0.0
+High,WM,0,0.0
+High,WMB,0,0.0
+High,WMT,0,0.0
+High,WRB,0,0.0
+High,WSM,0,0.0
+High,WST,0,0.0
+High,WTW,0,0.0
+High,WY,0,0.0
+High,WYNN,0,0.0
+High,XEL,0,0.0
+High,XOM,0,0.0
+High,XYL,0,0.0
+High,XYZ,0,0.0
+High,YUM,0,0.0
+High,ZBH,0,0.0
+High,ZBRA,0,0.0
+High,ZTS,0,0.0
+Low,A,0,0.0
+Low,AAPL,0,0.0
+Low,ABBV,0,0.0
+Low,ABNB,0,0.0
+Low,ABT,0,0.0
+Low,ACGL,0,0.0
+Low,ACN,0,0.0
+Low,ADBE,0,0.0
+Low,ADI,0,0.0
+Low,ADM,0,0.0
+Low,ADP,0,0.0
+Low,ADSK,0,0.0
+Low,AEE,0,0.0
+Low,AEP,0,0.0
+Low,AES,0,0.0
+Low,AFL,0,0.0
+Low,AIG,0,0.0
+Low,AIZ,0,0.0
+Low,AJG,0,0.0
+Low,AKAM,0,0.0
+Low,ALB,0,0.0
+Low,ALGN,0,0.0
+Low,ALL,0,0.0
+Low,ALLE,0,0.0
+Low,AMAT,0,0.0
+Low,AMCR,0,0.0
+Low,AMD,0,0.0
+Low,AME,0,0.0
+Low,AMGN,0,0.0
+Low,AMP,0,0.0
+Low,AMT,0,0.0
+Low,AMZN,0,0.0
+Low,ANET,0,0.0
+Low,AON,0,0.0
+Low,AOS,0,0.0
+Low,APA,0,0.0
+Low,APD,0,0.0
+Low,APH,0,0.0
+Low,APO,0,0.0
+Low,APP,70,6.97
+Low,APTV,0,0.0
+Low,ARE,0,0.0
+Low,ARES,0,0.0
+Low,ATO,0,0.0
+Low,AVGO,0,0.0
+Low,AVY,0,0.0
+Low,AWK,0,0.0
+Low,AXON,0,0.0
+Low,AXP,0,0.0
+Low,AZO,0,0.0
+Low,BA,0,0.0
+Low,BAC,0,0.0
+Low,BALL,0,0.0
+Low,BAX,0,0.0
+Low,BBY,0,0.0
+Low,BDX,0,0.0
+Low,BE,0,0.0
+Low,BEN,0,0.0
+Low,BF-B,0,0.0
+Low,BG,0,0.0
+Low,BIIB,0,0.0
+Low,BKNG,0,0.0
+Low,BKR,0,0.0
+Low,BLK,0,0.0
+Low,BMY,0,0.0
+Low,BNY,0,0.0
+Low,BR,0,0.0
+Low,BRK-B,0,0.0
+Low,BRO,0,0.0
+Low,BSX,0,0.0
+Low,BX,0,0.0
+Low,BXP,0,0.0
+Low,C,0,0.0
+Low,CAH,0,0.0
+Low,CARR,0,0.0
+Low,CASY,0,0.0
+Low,CAT,0,0.0
+Low,CB,0,0.0
+Low,CBOE,0,0.0
+Low,CBRE,0,0.0
+Low,CCI,0,0.0
+Low,CCL,0,0.0
+Low,CDNS,0,0.0
+Low,CDW,0,0.0
+Low,CEG,263,26.17
+Low,CF,0,0.0
+Low,CFG,0,0.0
+Low,CHD,0,0.0
+Low,CHRW,0,0.0
+Low,CHTR,0,0.0
+Low,CI,0,0.0
+Low,CIEN,0,0.0
+Low,CINF,0,0.0
+Low,CL,0,0.0
+Low,CLX,0,0.0
+Low,CMCSA,0,0.0
+Low,CME,0,0.0
+Low,CMG,0,0.0
+Low,CMI,0,0.0
+Low,CMS,0,0.0
+Low,CNC,0,0.0
+Low,CNP,0,0.0
+Low,COF,0,0.0
+Low,COHR,0,0.0
+Low,COIN,69,6.87
+Low,COO,0,0.0
+Low,COP,0,0.0
+Low,COR,0,0.0
+Low,COST,0,0.0
+Low,CPAY,0,0.0
+Low,CPRT,0,0.0
+Low,CPT,0,0.0
+Low,CRH,0,0.0
+Low,CRL,0,0.0
+Low,CRM,0,0.0
+Low,CRWD,0,0.0
+Low,CSCO,0,0.0
+Low,CSGP,0,0.0
+Low,CSX,0,0.0
+Low,CTAS,0,0.0
+Low,CTSH,0,0.0
+Low,CVNA,0,0.0
+Low,CVS,0,0.0
+Low,CVX,0,0.0
+Low,D,0,0.0
+Low,DAL,0,0.0
+Low,DASH,0,0.0
+Low,DD,0,0.0
+Low,DDOG,0,0.0
+Low,DE,0,0.0
+Low,DECK,0,0.0
+Low,DELL,0,0.0
+Low,DG,0,0.0
+Low,DGX,0,0.0
+Low,DHI,0,0.0
+Low,DHR,0,0.0
+Low,DIS,0,0.0
+Low,DLR,0,0.0
+Low,DLTR,0,0.0
+Low,DOC,0,0.0
+Low,DOV,0,0.0
+Low,DOW,0,0.0
+Low,DPZ,0,0.0
+Low,DRI,0,0.0
+Low,DTE,0,0.0
+Low,DUK,0,0.0
+Low,DVA,0,0.0
+Low,DVN,0,0.0
+Low,DXCM,0,0.0
+Low,EBAY,0,0.0
+Low,ECHO,0,0.0
+Low,ECL,0,0.0
+Low,ED,0,0.0
+Low,EFX,0,0.0
+Low,EG,0,0.0
+Low,EIX,0,0.0
+Low,EL,0,0.0
+Low,ELV,0,0.0
+Low,EME,0,0.0
+Low,EMR,0,0.0
+Low,EOG,0,0.0
+Low,EQIX,0,0.0
+Low,EQT,0,0.0
+Low,ERIE,0,0.0
+Low,ES,0,0.0
+Low,ESS,0,0.0
+Low,ETN,0,0.0
+Low,ETR,0,0.0
+Low,EVRG,0,0.0
+Low,EW,0,0.0
+Low,EXC,0,0.0
+Low,EXE,26,2.59
+Low,EXPD,0,0.0
+Low,EXPE,0,0.0
+Low,EXR,0,0.0
+Low,F,0,0.0
+Low,FANG,0,0.0
+Low,FAST,0,0.0
+Low,FCX,0,0.0
+Low,FDS,0,0.0
+Low,FDX,0,0.0
+Low,FDXF,1005,100.0
+Low,FE,0,0.0
+Low,FERG,0,0.0
+Low,FFIV,0,0.0
+Low,FICO,0,0.0
+Low,FIS,0,0.0
+Low,FISV,0,0.0
+Low,FITB,0,0.0
+Low,FIX,0,0.0
+Low,FLEX,0,0.0
+Low,FOX,0,0.0
+Low,FOXA,0,0.0
+Low,FRT,0,0.0
+Low,FSLR,0,0.0
+Low,FTNT,0,0.0
+Low,FTV,0,0.0
+Low,GD,0,0.0
+Low,GDDY,0,0.0
+Low,GE,0,0.0
+Low,GEHC,492,48.96
+Low,GEN,0,0.0
+Low,GEV,812,80.8
+Low,GILD,0,0.0
+Low,GIS,0,0.0
+Low,GL,0,0.0
+Low,GLW,0,0.0
+Low,GM,0,0.0
+Low,GNRC,0,0.0
+Low,GOOG,0,0.0
+Low,GOOGL,0,0.0
+Low,GPC,0,0.0
+Low,GPN,0,0.0
+Low,GRMN,0,0.0
+Low,GS,0,0.0
+Low,GWW,0,0.0
+Low,HAL,0,0.0
+Low,HAS,0,0.0
+Low,HBAN,0,0.0
+Low,HCA,0,0.0
+Low,HD,0,0.0
+Low,HIG,0,0.0
+Low,HII,0,0.0
+Low,HLT,0,0.0
+Low,HON,0,0.0
+Low,HONA,1005,100.0
+Low,HOOD,143,14.23
+Low,HPE,0,0.0
+Low,HPQ,0,0.0
+Low,HRL,0,0.0
+Low,HSIC,0,0.0
+Low,HST,0,0.0
+Low,HSY,0,0.0
+Low,HUBB,0,0.0
+Low,HUM,0,0.0
+Low,HWM,0,0.0
+Low,IBKR,0,0.0
+Low,IBM,0,0.0
+Low,ICE,0,0.0
+Low,IDXX,0,0.0
+Low,IEX,0,0.0
+Low,IFF,0,0.0
+Low,ILMN,0,0.0
+Low,INCY,0,0.0
+Low,INTC,0,0.0
+Low,INTU,0,0.0
+Low,INVH,0,0.0
+Low,IP,0,0.0
+Low,IQV,0,0.0
+Low,IR,0,0.0
+Low,IRM,0,0.0
+Low,ISRG,0,0.0
+Low,IT,0,0.0
+Low,ITW,0,0.0
+Low,IVZ,0,0.0
+Low,J,0,0.0
+Low,JBHT,0,0.0
+Low,JBL,0,0.0
+Low,JCI,0,0.0
+Low,JKHY,0,0.0
+Low,JNJ,0,0.0
+Low,JPM,0,0.0
+Low,KDP,0,0.0
+Low,KEY,0,0.0
+Low,KEYS,0,0.0
+Low,KHC,0,0.0
+Low,KIM,0,0.0
+Low,KKR,0,0.0
+Low,KLAC,0,0.0
+Low,KMB,0,0.0
+Low,KMI,0,0.0
+Low,KO,0,0.0
+Low,KR,0,0.0
+Low,L,0,0.0
+Low,LDOS,0,0.0
+Low,LEN,0,0.0
+Low,LH,0,0.0
+Low,LHX,0,0.0
+Low,LII,0,0.0
+Low,LIN,0,0.0
+Low,LITE,0,0.0
+Low,LLY,0,0.0
+Low,LMT,0,0.0
+Low,LNT,0,0.0
+Low,LOW,0,0.0
+Low,LRCX,0,0.0
+Low,LULU,0,0.0
+Low,LUV,0,0.0
+Low,LVS,0,0.0
+Low,LYB,0,0.0
+Low,LYV,0,0.0
+Low,MA,0,0.0
+Low,MAA,0,0.0
+Low,MAR,0,0.0
+Low,MAS,0,0.0
+Low,MCD,0,0.0
+Low,MCHP,0,0.0
+Low,MCK,0,0.0
+Low,MCO,0,0.0
+Low,MDLZ,0,0.0
+Low,MDT,0,0.0
+Low,MET,0,0.0
+Low,META,0,0.0
+Low,MGM,0,0.0
+Low,MKC,0,0.0
+Low,MLM,0,0.0
+Low,MMM,0,0.0
+Low,MNST,0,0.0
+Low,MO,0,0.0
+Low,MOS,0,0.0
+Low,MPC,0,0.0
+Low,MPWR,0,0.0
+Low,MRK,0,0.0
+Low,MRNA,0,0.0
+Low,MRSH,0,0.0
+Low,MRVL,0,0.0
+Low,MS,0,0.0
+Low,MSCI,0,0.0
+Low,MSFT,0,0.0
+Low,MSI,0,0.0
+Low,MTB,0,0.0
+Low,MTD,0,0.0
+Low,MU,0,0.0
+Low,NCLH,0,0.0
+Low,NDAQ,0,0.0
+Low,NDSN,0,0.0
+Low,NEE,0,0.0
+Low,NEM,0,0.0
+Low,NFLX,0,0.0
+Low,NI,0,0.0
+Low,NKE,0,0.0
+Low,NOC,0,0.0
+Low,NOW,0,0.0
+Low,NRG,0,0.0
+Low,NSC,0,0.0
+Low,NTAP,0,0.0
+Low,NTRS,0,0.0
+Low,NUE,0,0.0
+Low,NVDA,0,0.0
+Low,NVR,0,0.0
+Low,NWS,0,0.0
+Low,NWSA,0,0.0
+Low,NXPI,0,0.0
+Low,O,0,0.0
+Low,ODFL,0,0.0
+Low,OKE,0,0.0
+Low,OKTA,0,0.0
+Low,OMC,0,0.0
+Low,ON,0,0.0
+Low,ORCL,0,0.0
+Low,ORLY,0,0.0
+Low,OTIS,0,0.0
+Low,OXY,0,0.0
+Low,P,0,0.0
+Low,PANW,0,0.0
+Low,PAYX,0,0.0
+Low,PCAR,0,0.0
+Low,PCG,0,0.0
+Low,PEG,0,0.0
+Low,PEP,0,0.0
+Low,PFE,0,0.0
+Low,PFG,0,0.0
+Low,PG,0,0.0
+Low,PGR,0,0.0
+Low,PH,0,0.0
+Low,PHM,0,0.0
+Low,PKG,0,0.0
+Low,PLD,0,0.0
+Low,PLTR,0,0.0
+Low,PM,0,0.0
+Low,PNC,0,0.0
+Low,PNR,0,0.0
+Low,PNW,0,0.0
+Low,PODD,0,0.0
+Low,PPG,0,0.0
+Low,PPL,0,0.0
+Low,PRU,0,0.0
+Low,PSA,0,0.0
+Low,PSX,0,0.0
+Low,PTC,0,0.0
+Low,PWR,0,0.0
+Low,PYPL,0,0.0
+Low,Q,1005,100.0
+Low,QCOM,0,0.0
+Low,RCL,0,0.0
+Low,RDDT,808,80.4
+Low,REG,0,0.0
+Low,REGN,0,0.0
+Low,RF,0,0.0
+Low,RJF,0,0.0
+Low,RL,0,0.0
+Low,RMD,0,0.0
+Low,ROK,0,0.0
+Low,ROL,0,0.0
+Low,ROP,0,0.0
+Low,ROST,0,0.0
+Low,RSG,0,0.0
+Low,RTX,0,0.0
+Low,RVTY,0,0.0
+Low,SBAC,0,0.0
+Low,SBUX,0,0.0
+Low,SCHW,0,0.0
+Low,SHW,0,0.0
+Low,SJM,0,0.0
+Low,SKYD,0,0.0
+Low,SLB,0,0.0
+Low,SMCI,0,0.0
+Low,SNA,0,0.0
+Low,SNDK,1005,100.0
+Low,SNPS,0,0.0
+Low,SO,0,0.0
+Low,SOLV,811,80.7
+Low,SPG,0,0.0
+Low,SPGI,0,0.0
+Low,SRE,0,0.0
+Low,STE,0,0.0
+Low,STLD,0,0.0
+Low,STT,0,0.0
+Low,STX,0,0.0
+Low,STZ,0,0.0
+Low,SW,0,0.0
+Low,SWK,0,0.0
+Low,SWKS,0,0.0
+Low,SYF,0,0.0
+Low,SYK,0,0.0
+Low,SYY,0,0.0
+Low,T,0,0.0
+Low,TDG,0,0.0
+Low,TDY,0,0.0
+Low,TECH,0,0.0
+Low,TEL,0,0.0
+Low,TER,0,0.0
+Low,TFC,0,0.0
+Low,TGT,0,0.0
+Low,TJX,0,0.0
+Low,TKO,0,0.0
+Low,TMO,0,0.0
+Low,TMUS,0,0.0
+Low,TPL,0,0.0
+Low,TPR,0,0.0
+Low,TRGP,0,0.0
+Low,TRMB,0,0.0
+Low,TROW,0,0.0
+Low,TRV,0,0.0
+Low,TSCO,0,0.0
+Low,TSLA,0,0.0
+Low,TSN,0,0.0
+Low,TT,0,0.0
+Low,TTWO,0,0.0
+Low,TWLO,0,0.0
+Low,TXN,0,0.0
+Low,TXT,0,0.0
+Low,TYL,0,0.0
+Low,UAL,0,0.0
+Low,UBER,0,0.0
+Low,UDR,0,0.0
+Low,UHS,0,0.0
+Low,ULTA,0,0.0
+Low,UNH,0,0.0
+Low,UNP,0,0.0
+Low,UPS,0,0.0
+Low,URI,0,0.0
+Low,USB,0,0.0
+Low,V,0,0.0
+Low,VEEV,0,0.0
+Low,VICI,0,0.0
+Low,VLO,0,0.0
+Low,VLTO,692,68.86
+Low,VMC,0,0.0
+Low,VMRK,0,0.0
+Low,VRSK,0,0.0
+Low,VRSN,0,0.0
+Low,VRT,0,0.0
+Low,VRTX,0,0.0
+Low,VST,0,0.0
+Low,VTR,0,0.0
+Low,VTRS,0,0.0
+Low,VYLR,1005,100.0
+Low,VZ,0,0.0
+Low,WAB,0,0.0
+Low,WAT,0,0.0
+Low,WDAY,0,0.0
+Low,WDC,0,0.0
+Low,WEC,0,0.0
+Low,WELL,0,0.0
+Low,WFC,0,0.0
+Low,WM,0,0.0
+Low,WMB,0,0.0
+Low,WMT,0,0.0
+Low,WRB,0,0.0
+Low,WSM,0,0.0
+Low,WST,0,0.0
+Low,WTW,0,0.0
+Low,WY,0,0.0
+Low,WYNN,0,0.0
+Low,XEL,0,0.0
+Low,XOM,0,0.0
+Low,XYL,0,0.0
+Low,XYZ,0,0.0
+Low,YUM,0,0.0
+Low,ZBH,0,0.0
+Low,ZBRA,0,0.0
+Low,ZTS,0,0.0
+Open,A,0,0.0
+Open,AAPL,0,0.0
+Open,ABBV,0,0.0
+Open,ABNB,0,0.0
+Open,ABT,0,0.0
+Open,ACGL,0,0.0
+Open,ACN,0,0.0
+Open,ADBE,0,0.0
+Open,ADI,0,0.0
+Open,ADM,0,0.0
+Open,ADP,0,0.0
+Open,ADSK,0,0.0
+Open,AEE,0,0.0
+Open,AEP,0,0.0
+Open,AES,0,0.0
+Open,AFL,0,0.0
+Open,AIG,0,0.0
+Open,AIZ,0,0.0
+Open,AJG,0,0.0
+Open,AKAM,0,0.0
+Open,ALB,0,0.0
+Open,ALGN,0,0.0
+Open,ALL,0,0.0
+Open,ALLE,0,0.0
+Open,AMAT,0,0.0
+Open,AMCR,0,0.0
+Open,AMD,0,0.0
+Open,AME,0,0.0
+Open,AMGN,0,0.0
+Open,AMP,0,0.0
+Open,AMT,0,0.0
+Open,AMZN,0,0.0
+Open,ANET,0,0.0
+Open,AON,0,0.0
+Open,AOS,0,0.0
+Open,APA,0,0.0
+Open,APD,0,0.0
+Open,APH,0,0.0
+Open,APO,0,0.0
+Open,APP,70,6.97
+Open,APTV,0,0.0
+Open,ARE,0,0.0
+Open,ARES,0,0.0
+Open,ATO,0,0.0
+Open,AVGO,0,0.0
+Open,AVY,0,0.0
+Open,AWK,0,0.0
+Open,AXON,0,0.0
+Open,AXP,0,0.0
+Open,AZO,0,0.0
+Open,BA,0,0.0
+Open,BAC,0,0.0
+Open,BALL,0,0.0
+Open,BAX,0,0.0
+Open,BBY,0,0.0
+Open,BDX,0,0.0
+Open,BE,0,0.0
+Open,BEN,0,0.0
+Open,BF-B,0,0.0
+Open,BG,0,0.0
+Open,BIIB,0,0.0
+Open,BKNG,0,0.0
+Open,BKR,0,0.0
+Open,BLK,0,0.0
+Open,BMY,0,0.0
+Open,BNY,0,0.0
+Open,BR,0,0.0
+Open,BRK-B,0,0.0
+Open,BRO,0,0.0
+Open,BSX,0,0.0
+Open,BX,0,0.0
+Open,BXP,0,0.0
+Open,C,0,0.0
+Open,CAH,0,0.0
+Open,CARR,0,0.0
+Open,CASY,0,0.0
+Open,CAT,0,0.0
+Open,CB,0,0.0
+Open,CBOE,0,0.0
+Open,CBRE,0,0.0
+Open,CCI,0,0.0
+Open,CCL,0,0.0
+Open,CDNS,0,0.0
+Open,CDW,0,0.0
+Open,CEG,263,26.17
+Open,CF,0,0.0
+Open,CFG,0,0.0
+Open,CHD,0,0.0
+Open,CHRW,0,0.0
+Open,CHTR,0,0.0
+Open,CI,0,0.0
+Open,CIEN,0,0.0
+Open,CINF,0,0.0
+Open,CL,0,0.0
+Open,CLX,0,0.0
+Open,CMCSA,0,0.0
+Open,CME,0,0.0
+Open,CMG,0,0.0
+Open,CMI,0,0.0
+Open,CMS,0,0.0
+Open,CNC,0,0.0
+Open,CNP,0,0.0
+Open,COF,0,0.0
+Open,COHR,0,0.0
+Open,COIN,69,6.87
+Open,COO,0,0.0
+Open,COP,0,0.0
+Open,COR,0,0.0
+Open,COST,0,0.0
+Open,CPAY,0,0.0
+Open,CPRT,0,0.0
+Open,CPT,0,0.0
+Open,CRH,0,0.0
+Open,CRL,0,0.0
+Open,CRM,0,0.0
+Open,CRWD,0,0.0
+Open,CSCO,0,0.0
+Open,CSGP,0,0.0
+Open,CSX,0,0.0
+Open,CTAS,0,0.0
+Open,CTSH,0,0.0
+Open,CVNA,0,0.0
+Open,CVS,0,0.0
+Open,CVX,0,0.0
+Open,D,0,0.0
+Open,DAL,0,0.0
+Open,DASH,0,0.0
+Open,DD,0,0.0
+Open,DDOG,0,0.0
+Open,DE,0,0.0
+Open,DECK,0,0.0
+Open,DELL,0,0.0
+Open,DG,0,0.0
+Open,DGX,0,0.0
+Open,DHI,0,0.0
+Open,DHR,0,0.0
+Open,DIS,0,0.0
+Open,DLR,0,0.0
+Open,DLTR,0,0.0
+Open,DOC,0,0.0
+Open,DOV,0,0.0
+Open,DOW,0,0.0
+Open,DPZ,0,0.0
+Open,DRI,0,0.0
+Open,DTE,0,0.0
+Open,DUK,0,0.0
+Open,DVA,0,0.0
+Open,DVN,0,0.0
+Open,DXCM,0,0.0
+Open,EBAY,0,0.0
+Open,ECHO,0,0.0
+Open,ECL,0,0.0
+Open,ED,0,0.0
+Open,EFX,0,0.0
+Open,EG,0,0.0
+Open,EIX,0,0.0
+Open,EL,0,0.0
+Open,ELV,0,0.0
+Open,EME,0,0.0
+Open,EMR,0,0.0
+Open,EOG,0,0.0
+Open,EQIX,0,0.0
+Open,EQT,0,0.0
+Open,ERIE,0,0.0
+Open,ES,0,0.0
+Open,ESS,0,0.0
+Open,ETN,0,0.0
+Open,ETR,0,0.0
+Open,EVRG,0,0.0
+Open,EW,0,0.0
+Open,EXC,0,0.0
+Open,EXE,26,2.59
+Open,EXPD,0,0.0
+Open,EXPE,0,0.0
+Open,EXR,0,0.0
+Open,F,0,0.0
+Open,FANG,0,0.0
+Open,FAST,0,0.0
+Open,FCX,0,0.0
+Open,FDS,0,0.0
+Open,FDX,0,0.0
+Open,FDXF,1005,100.0
+Open,FE,0,0.0
+Open,FERG,0,0.0
+Open,FFIV,0,0.0
+Open,FICO,0,0.0
+Open,FIS,0,0.0
+Open,FISV,0,0.0
+Open,FITB,0,0.0
+Open,FIX,0,0.0
+Open,FLEX,0,0.0
+Open,FOX,0,0.0
+Open,FOXA,0,0.0
+Open,FRT,0,0.0
+Open,FSLR,0,0.0
+Open,FTNT,0,0.0
+Open,FTV,0,0.0
+Open,GD,0,0.0
+Open,GDDY,0,0.0
+Open,GE,0,0.0
+Open,GEHC,492,48.96
+Open,GEN,0,0.0
+Open,GEV,812,80.8
+Open,GILD,0,0.0
+Open,GIS,0,0.0
+Open,GL,0,0.0
+Open,GLW,0,0.0
+Open,GM,0,0.0
+Open,GNRC,0,0.0
+Open,GOOG,0,0.0
+Open,GOOGL,0,0.0
+Open,GPC,0,0.0
+Open,GPN,0,0.0
+Open,GRMN,0,0.0
+Open,GS,0,0.0
+Open,GWW,0,0.0
+Open,HAL,0,0.0
+Open,HAS,0,0.0
+Open,HBAN,0,0.0
+Open,HCA,0,0.0
+Open,HD,0,0.0
+Open,HIG,0,0.0
+Open,HII,0,0.0
+Open,HLT,0,0.0
+Open,HON,0,0.0
+Open,HONA,1005,100.0
+Open,HOOD,143,14.23
+Open,HPE,0,0.0
+Open,HPQ,0,0.0
+Open,HRL,0,0.0
+Open,HSIC,0,0.0
+Open,HST,0,0.0
+Open,HSY,0,0.0
+Open,HUBB,0,0.0
+Open,HUM,0,0.0
+Open,HWM,0,0.0
+Open,IBKR,0,0.0
+Open,IBM,0,0.0
+Open,ICE,0,0.0
+Open,IDXX,0,0.0
+Open,IEX,0,0.0
+Open,IFF,0,0.0
+Open,ILMN,0,0.0
+Open,INCY,0,0.0
+Open,INTC,0,0.0
+Open,INTU,0,0.0
+Open,INVH,0,0.0
+Open,IP,0,0.0
+Open,IQV,0,0.0
+Open,IR,0,0.0
+Open,IRM,0,0.0
+Open,ISRG,0,0.0
+Open,IT,0,0.0
+Open,ITW,0,0.0
+Open,IVZ,0,0.0
+Open,J,0,0.0
+Open,JBHT,0,0.0
+Open,JBL,0,0.0
+Open,JCI,0,0.0
+Open,JKHY,0,0.0
+Open,JNJ,0,0.0
+Open,JPM,0,0.0
+Open,KDP,0,0.0
+Open,KEY,0,0.0
+Open,KEYS,0,0.0
+Open,KHC,0,0.0
+Open,KIM,0,0.0
+Open,KKR,0,0.0
+Open,KLAC,0,0.0
+Open,KMB,0,0.0
+Open,KMI,0,0.0
+Open,KO,0,0.0
+Open,KR,0,0.0
+Open,L,0,0.0
+Open,LDOS,0,0.0
+Open,LEN,0,0.0
+Open,LH,0,0.0
+Open,LHX,0,0.0
+Open,LII,0,0.0
+Open,LIN,0,0.0
+Open,LITE,0,0.0
+Open,LLY,0,0.0
+Open,LMT,0,0.0
+Open,LNT,0,0.0
+Open,LOW,0,0.0
+Open,LRCX,0,0.0
+Open,LULU,0,0.0
+Open,LUV,0,0.0
+Open,LVS,0,0.0
+Open,LYB,0,0.0
+Open,LYV,0,0.0
+Open,MA,0,0.0
+Open,MAA,0,0.0
+Open,MAR,0,0.0
+Open,MAS,0,0.0
+Open,MCD,0,0.0
+Open,MCHP,0,0.0
+Open,MCK,0,0.0
+Open,MCO,0,0.0
+Open,MDLZ,0,0.0
+Open,MDT,0,0.0
+Open,MET,0,0.0
+Open,META,0,0.0
+Open,MGM,0,0.0
+Open,MKC,0,0.0
+Open,MLM,0,0.0
+Open,MMM,0,0.0
+Open,MNST,0,0.0
+Open,MO,0,0.0
+Open,MOS,0,0.0
+Open,MPC,0,0.0
+Open,MPWR,0,0.0
+Open,MRK,0,0.0
+Open,MRNA,0,0.0
+Open,MRSH,0,0.0
+Open,MRVL,0,0.0
+Open,MS,0,0.0
+Open,MSCI,0,0.0
+Open,MSFT,0,0.0
+Open,MSI,0,0.0
+Open,MTB,0,0.0
+Open,MTD,0,0.0
+Open,MU,0,0.0
+Open,NCLH,0,0.0
+Open,NDAQ,0,0.0
+Open,NDSN,0,0.0
+Open,NEE,0,0.0
+Open,NEM,0,0.0
+Open,NFLX,0,0.0
+Open,NI,0,0.0
+Open,NKE,0,0.0
+Open,NOC,0,0.0
+Open,NOW,0,0.0
+Open,NRG,0,0.0
+Open,NSC,0,0.0
+Open,NTAP,0,0.0
+Open,NTRS,0,0.0
+Open,NUE,0,0.0
+Open,NVDA,0,0.0
+Open,NVR,0,0.0
+Open,NWS,0,0.0
+Open,NWSA,0,0.0
+Open,NXPI,0,0.0
+Open,O,0,0.0
+Open,ODFL,0,0.0
+Open,OKE,0,0.0
+Open,OKTA,0,0.0
+Open,OMC,0,0.0
+Open,ON,0,0.0
+Open,ORCL,0,0.0
+Open,ORLY,0,0.0
+Open,OTIS,0,0.0
+Open,OXY,0,0.0
+Open,P,0,0.0
+Open,PANW,0,0.0
+Open,PAYX,0,0.0
+Open,PCAR,0,0.0
+Open,PCG,0,0.0
+Open,PEG,0,0.0
+Open,PEP,0,0.0
+Open,PFE,0,0.0
+Open,PFG,0,0.0
+Open,PG,0,0.0
+Open,PGR,0,0.0
+Open,PH,0,0.0
+Open,PHM,0,0.0
+Open,PKG,0,0.0
+Open,PLD,0,0.0
+Open,PLTR,0,0.0
+Open,PM,0,0.0
+Open,PNC,0,0.0
+Open,PNR,0,0.0
+Open,PNW,0,0.0
+Open,PODD,0,0.0
+Open,PPG,0,0.0
+Open,PPL,0,0.0
+Open,PRU,0,0.0
+Open,PSA,0,0.0
+Open,PSX,0,0.0
+Open,PTC,0,0.0
+Open,PWR,0,0.0
+Open,PYPL,0,0.0
+Open,Q,1005,100.0
+Open,QCOM,0,0.0
+Open,RCL,0,0.0
+Open,RDDT,808,80.4
+Open,REG,0,0.0
+Open,REGN,0,0.0
+Open,RF,0,0.0
+Open,RJF,0,0.0
+Open,RL,0,0.0
+Open,RMD,0,0.0
+Open,ROK,0,0.0
+Open,ROL,0,0.0
+Open,ROP,0,0.0
+Open,ROST,0,0.0
+Open,RSG,0,0.0
+Open,RTX,0,0.0
+Open,RVTY,0,0.0
+Open,SBAC,0,0.0
+Open,SBUX,0,0.0
+Open,SCHW,0,0.0
+Open,SHW,0,0.0
+Open,SJM,0,0.0
+Open,SKYD,0,0.0
+Open,SLB,0,0.0
+Open,SMCI,0,0.0
+Open,SNA,0,0.0
+Open,SNDK,1005,100.0
+Open,SNPS,0,0.0
+Open,SO,0,0.0
+Open,SOLV,811,80.7
+Open,SPG,0,0.0
+Open,SPGI,0,0.0
+Open,SRE,0,0.0
+Open,STE,0,0.0
+Open,STLD,0,0.0
+Open,STT,0,0.0
+Open,STX,0,0.0
+Open,STZ,0,0.0
+Open,SW,0,0.0
+Open,SWK,0,0.0
+Open,SWKS,0,0.0
+Open,SYF,0,0.0
+Open,SYK,0,0.0
+Open,SYY,0,0.0
+Open,T,0,0.0
+Open,TDG,0,0.0
+Open,TDY,0,0.0
+Open,TECH,0,0.0
+Open,TEL,0,0.0
+Open,TER,0,0.0
+Open,TFC,0,0.0
+Open,TGT,0,0.0
+Open,TJX,0,0.0
+Open,TKO,0,0.0
+Open,TMO,0,0.0
+Open,TMUS,0,0.0
+Open,TPL,0,0.0
+Open,TPR,0,0.0
+Open,TRGP,0,0.0
+Open,TRMB,0,0.0
+Open,TROW,0,0.0
+Open,TRV,0,0.0
+Open,TSCO,0,0.0
+Open,TSLA,0,0.0
+Open,TSN,0,0.0
+Open,TT,0,0.0
+Open,TTWO,0,0.0
+Open,TWLO,0,0.0
+Open,TXN,0,0.0
+Open,TXT,0,0.0
+Open,TYL,0,0.0
+Open,UAL,0,0.0
+Open,UBER,0,0.0
+Open,UDR,0,0.0
+Open,UHS,0,0.0
+Open,ULTA,0,0.0
+Open,UNH,0,0.0
+Open,UNP,0,0.0
+Open,UPS,0,0.0
+Open,URI,0,0.0
+Open,USB,0,0.0
+Open,V,0,0.0
+Open,VEEV,0,0.0
+Open,VICI,0,0.0
+Open,VLO,0,0.0
+Open,VLTO,692,68.86
+Open,VMC,0,0.0
+Open,VMRK,0,0.0
+Open,VRSK,0,0.0
+Open,VRSN,0,0.0
+Open,VRT,0,0.0
+Open,VRTX,0,0.0
+Open,VST,0,0.0
+Open,VTR,0,0.0
+Open,VTRS,0,0.0
+Open,VYLR,1005,100.0
+Open,VZ,0,0.0
+Open,WAB,0,0.0
+Open,WAT,0,0.0
+Open,WDAY,0,0.0
+Open,WDC,0,0.0
+Open,WEC,0,0.0
+Open,WELL,0,0.0
+Open,WFC,0,0.0
+Open,WM,0,0.0
+Open,WMB,0,0.0
+Open,WMT,0,0.0
+Open,WRB,0,0.0
+Open,WSM,0,0.0
+Open,WST,0,0.0
+Open,WTW,0,0.0
+Open,WY,0,0.0
+Open,WYNN,0,0.0
+Open,XEL,0,0.0
+Open,XOM,0,0.0
+Open,XYL,0,0.0
+Open,XYZ,0,0.0
+Open,YUM,0,0.0
+Open,ZBH,0,0.0
+Open,ZBRA,0,0.0
+Open,ZTS,0,0.0
+Stock Splits,A,0,0.0
+Stock Splits,AAPL,0,0.0
+Stock Splits,ABBV,0,0.0
+Stock Splits,ABNB,0,0.0
+Stock Splits,ABT,0,0.0
+Stock Splits,ACGL,0,0.0
+Stock Splits,ACN,0,0.0
+Stock Splits,ADBE,0,0.0
+Stock Splits,ADI,0,0.0
+Stock Splits,ADM,0,0.0
+Stock Splits,ADP,0,0.0
+Stock Splits,ADSK,0,0.0
+Stock Splits,AEE,0,0.0
+Stock Splits,AEP,0,0.0
+Stock Splits,AES,0,0.0
+Stock Splits,AFL,0,0.0
+Stock Splits,AIG,0,0.0
+Stock Splits,AIZ,0,0.0
+Stock Splits,AJG,0,0.0
+Stock Splits,AKAM,0,0.0
+Stock Splits,ALB,0,0.0
+Stock Splits,ALGN,0,0.0
+Stock Splits,ALL,0,0.0
+Stock Splits,ALLE,0,0.0
+Stock Splits,AMAT,0,0.0
+Stock Splits,AMCR,0,0.0
+Stock Splits,AMD,0,0.0
+Stock Splits,AME,0,0.0
+Stock Splits,AMGN,0,0.0
+Stock Splits,AMP,0,0.0
+Stock Splits,AMT,0,0.0
+Stock Splits,AMZN,0,0.0
+Stock Splits,ANET,0,0.0
+Stock Splits,AON,0,0.0
+Stock Splits,AOS,0,0.0
+Stock Splits,APA,0,0.0
+Stock Splits,APD,0,0.0
+Stock Splits,APH,0,0.0
+Stock Splits,APO,0,0.0
+Stock Splits,APP,70,6.97
+Stock Splits,APTV,0,0.0
+Stock Splits,ARE,0,0.0
+Stock Splits,ARES,0,0.0
+Stock Splits,ATO,0,0.0
+Stock Splits,AVGO,0,0.0
+Stock Splits,AVY,0,0.0
+Stock Splits,AWK,0,0.0
+Stock Splits,AXON,0,0.0
+Stock Splits,AXP,0,0.0
+Stock Splits,AZO,0,0.0
+Stock Splits,BA,0,0.0
+Stock Splits,BAC,0,0.0
+Stock Splits,BALL,0,0.0
+Stock Splits,BAX,0,0.0
+Stock Splits,BBY,0,0.0
+Stock Splits,BDX,0,0.0
+Stock Splits,BE,0,0.0
+Stock Splits,BEN,0,0.0
+Stock Splits,BF-B,0,0.0
+Stock Splits,BG,0,0.0
+Stock Splits,BIIB,0,0.0
+Stock Splits,BKNG,0,0.0
+Stock Splits,BKR,0,0.0
+Stock Splits,BLK,0,0.0
+Stock Splits,BMY,0,0.0
+Stock Splits,BNY,0,0.0
+Stock Splits,BR,0,0.0
+Stock Splits,BRK-B,0,0.0
+Stock Splits,BRO,0,0.0
+Stock Splits,BSX,0,0.0
+Stock Splits,BX,0,0.0
+Stock Splits,BXP,0,0.0
+Stock Splits,C,0,0.0
+Stock Splits,CAH,0,0.0
+Stock Splits,CARR,0,0.0
+Stock Splits,CASY,0,0.0
+Stock Splits,CAT,0,0.0
+Stock Splits,CB,0,0.0
+Stock Splits,CBOE,0,0.0
+Stock Splits,CBRE,0,0.0
+Stock Splits,CCI,0,0.0
+Stock Splits,CCL,0,0.0
+Stock Splits,CDNS,0,0.0
+Stock Splits,CDW,0,0.0
+Stock Splits,CEG,263,26.17
+Stock Splits,CF,0,0.0
+Stock Splits,CFG,0,0.0
+Stock Splits,CHD,0,0.0
+Stock Splits,CHRW,0,0.0
+Stock Splits,CHTR,0,0.0
+Stock Splits,CI,0,0.0
+Stock Splits,CIEN,0,0.0
+Stock Splits,CINF,0,0.0
+Stock Splits,CL,0,0.0
+Stock Splits,CLX,0,0.0
+Stock Splits,CMCSA,0,0.0
+Stock Splits,CME,0,0.0
+Stock Splits,CMG,0,0.0
+Stock Splits,CMI,0,0.0
+Stock Splits,CMS,0,0.0
+Stock Splits,CNC,0,0.0
+Stock Splits,CNP,0,0.0
+Stock Splits,COF,0,0.0
+Stock Splits,COHR,0,0.0
+Stock Splits,COIN,69,6.87
+Stock Splits,COO,0,0.0
+Stock Splits,COP,0,0.0
+Stock Splits,COR,0,0.0
+Stock Splits,COST,0,0.0
+Stock Splits,CPAY,0,0.0
+Stock Splits,CPRT,0,0.0
+Stock Splits,CPT,0,0.0
+Stock Splits,CRH,0,0.0
+Stock Splits,CRL,0,0.0
+Stock Splits,CRM,0,0.0
+Stock Splits,CRWD,0,0.0
+Stock Splits,CSCO,0,0.0
+Stock Splits,CSGP,0,0.0
+Stock Splits,CSX,0,0.0
+Stock Splits,CTAS,0,0.0
+Stock Splits,CTSH,0,0.0
+Stock Splits,CVNA,0,0.0
+Stock Splits,CVS,0,0.0
+Stock Splits,CVX,0,0.0
+Stock Splits,D,0,0.0
+Stock Splits,DAL,0,0.0
+Stock Splits,DASH,0,0.0
+Stock Splits,DD,0,0.0
+Stock Splits,DDOG,0,0.0
+Stock Splits,DE,0,0.0
+Stock Splits,DECK,0,0.0
+Stock Splits,DELL,0,0.0
+Stock Splits,DG,0,0.0
+Stock Splits,DGX,0,0.0
+Stock Splits,DHI,0,0.0
+Stock Splits,DHR,0,0.0
+Stock Splits,DIS,0,0.0
+Stock Splits,DLR,0,0.0
+Stock Splits,DLTR,0,0.0
+Stock Splits,DOC,0,0.0
+Stock Splits,DOV,0,0.0
+Stock Splits,DOW,0,0.0
+Stock Splits,DPZ,0,0.0
+Stock Splits,DRI,0,0.0
+Stock Splits,DTE,0,0.0
+Stock Splits,DUK,0,0.0
+Stock Splits,DVA,0,0.0
+Stock Splits,DVN,0,0.0
+Stock Splits,DXCM,0,0.0
+Stock Splits,EBAY,0,0.0
+Stock Splits,ECHO,0,0.0
+Stock Splits,ECL,0,0.0
+Stock Splits,ED,0,0.0
+Stock Splits,EFX,0,0.0
+Stock Splits,EG,0,0.0
+Stock Splits,EIX,0,0.0
+Stock Splits,EL,0,0.0
+Stock Splits,ELV,0,0.0
+Stock Splits,EME,0,0.0
+Stock Splits,EMR,0,0.0
+Stock Splits,EOG,0,0.0
+Stock Splits,EQIX,0,0.0
+Stock Splits,EQT,0,0.0
+Stock Splits,ERIE,0,0.0
+Stock Splits,ES,0,0.0
+Stock Splits,ESS,0,0.0
+Stock Splits,ETN,0,0.0
+Stock Splits,ETR,0,0.0
+Stock Splits,EVRG,0,0.0
+Stock Splits,EW,0,0.0
+Stock Splits,EXC,0,0.0
+Stock Splits,EXE,26,2.59
+Stock Splits,EXPD,0,0.0
+Stock Splits,EXPE,0,0.0
+Stock Splits,EXR,0,0.0
+Stock Splits,F,0,0.0
+Stock Splits,FANG,0,0.0
+Stock Splits,FAST,0,0.0
+Stock Splits,FCX,0,0.0
+Stock Splits,FDS,0,0.0
+Stock Splits,FDX,0,0.0
+Stock Splits,FE,0,0.0
+Stock Splits,FERG,0,0.0
+Stock Splits,FFIV,0,0.0
+Stock Splits,FICO,0,0.0
+Stock Splits,FIS,0,0.0
+Stock Splits,FISV,0,0.0
+Stock Splits,FITB,0,0.0
+Stock Splits,FIX,0,0.0
+Stock Splits,FLEX,0,0.0
+Stock Splits,FOX,0,0.0
+Stock Splits,FOXA,0,0.0
+Stock Splits,FRT,0,0.0
+Stock Splits,FSLR,0,0.0
+Stock Splits,FTNT,0,0.0
+Stock Splits,FTV,0,0.0
+Stock Splits,GD,0,0.0
+Stock Splits,GDDY,0,0.0
+Stock Splits,GE,0,0.0
+Stock Splits,GEHC,492,48.96
+Stock Splits,GEN,0,0.0
+Stock Splits,GEV,812,80.8
+Stock Splits,GILD,0,0.0
+Stock Splits,GIS,0,0.0
+Stock Splits,GL,0,0.0
+Stock Splits,GLW,0,0.0
+Stock Splits,GM,0,0.0
+Stock Splits,GNRC,0,0.0
+Stock Splits,GOOG,0,0.0
+Stock Splits,GOOGL,0,0.0
+Stock Splits,GPC,0,0.0
+Stock Splits,GPN,0,0.0
+Stock Splits,GRMN,0,0.0
+Stock Splits,GS,0,0.0
+Stock Splits,GWW,0,0.0
+Stock Splits,HAL,0,0.0
+Stock Splits,HAS,0,0.0
+Stock Splits,HBAN,0,0.0
+Stock Splits,HCA,0,0.0
+Stock Splits,HD,0,0.0
+Stock Splits,HIG,0,0.0
+Stock Splits,HII,0,0.0
+Stock Splits,HLT,0,0.0
+Stock Splits,HON,0,0.0
+Stock Splits,HOOD,143,14.23
+Stock Splits,HPE,0,0.0
+Stock Splits,HPQ,0,0.0
+Stock Splits,HRL,0,0.0
+Stock Splits,HSIC,0,0.0
+Stock Splits,HST,0,0.0
+Stock Splits,HSY,0,0.0
+Stock Splits,HUBB,0,0.0
+Stock Splits,HUM,0,0.0
+Stock Splits,HWM,0,0.0
+Stock Splits,IBKR,0,0.0
+Stock Splits,IBM,0,0.0
+Stock Splits,ICE,0,0.0
+Stock Splits,IDXX,0,0.0
+Stock Splits,IEX,0,0.0
+Stock Splits,IFF,0,0.0
+Stock Splits,ILMN,0,0.0
+Stock Splits,INCY,0,0.0
+Stock Splits,INTC,0,0.0
+Stock Splits,INTU,0,0.0
+Stock Splits,INVH,0,0.0
+Stock Splits,IP,0,0.0
+Stock Splits,IQV,0,0.0
+Stock Splits,IR,0,0.0
+Stock Splits,IRM,0,0.0
+Stock Splits,ISRG,0,0.0
+Stock Splits,IT,0,0.0
+Stock Splits,ITW,0,0.0
+Stock Splits,IVZ,0,0.0
+Stock Splits,J,0,0.0
+Stock Splits,JBHT,0,0.0
+Stock Splits,JBL,0,0.0
+Stock Splits,JCI,0,0.0
+Stock Splits,JKHY,0,0.0
+Stock Splits,JNJ,0,0.0
+Stock Splits,JPM,0,0.0
+Stock Splits,KDP,0,0.0
+Stock Splits,KEY,0,0.0
+Stock Splits,KEYS,0,0.0
+Stock Splits,KHC,0,0.0
+Stock Splits,KIM,0,0.0
+Stock Splits,KKR,0,0.0
+Stock Splits,KLAC,0,0.0
+Stock Splits,KMB,0,0.0
+Stock Splits,KMI,0,0.0
+Stock Splits,KO,0,0.0
+Stock Splits,KR,0,0.0
+Stock Splits,L,0,0.0
+Stock Splits,LDOS,0,0.0
+Stock Splits,LEN,0,0.0
+Stock Splits,LH,0,0.0
+Stock Splits,LHX,0,0.0
+Stock Splits,LII,0,0.0
+Stock Splits,LIN,0,0.0
+Stock Splits,LITE,0,0.0
+Stock Splits,LLY,0,0.0
+Stock Splits,LMT,0,0.0
+Stock Splits,LNT,0,0.0
+Stock Splits,LOW,0,0.0
+Stock Splits,LRCX,0,0.0
+Stock Splits,LULU,0,0.0
+Stock Splits,LUV,0,0.0
+Stock Splits,LVS,0,0.0
+Stock Splits,LYB,0,0.0
+Stock Splits,LYV,0,0.0
+Stock Splits,MA,0,0.0
+Stock Splits,MAA,0,0.0
+Stock Splits,MAR,0,0.0
+Stock Splits,MAS,0,0.0
+Stock Splits,MCD,0,0.0
+Stock Splits,MCHP,0,0.0
+Stock Splits,MCK,0,0.0
+Stock Splits,MCO,0,0.0
+Stock Splits,MDLZ,0,0.0
+Stock Splits,MDT,0,0.0
+Stock Splits,MET,0,0.0
+Stock Splits,META,0,0.0
+Stock Splits,MGM,0,0.0
+Stock Splits,MKC,0,0.0
+Stock Splits,MLM,0,0.0
+Stock Splits,MMM,0,0.0
+Stock Splits,MNST,0,0.0
+Stock Splits,MO,0,0.0
+Stock Splits,MOS,0,0.0
+Stock Splits,MPC,0,0.0
+Stock Splits,MPWR,0,0.0
+Stock Splits,MRK,0,0.0
+Stock Splits,MRNA,0,0.0
+Stock Splits,MRSH,0,0.0
+Stock Splits,MRVL,0,0.0
+Stock Splits,MS,0,0.0
+Stock Splits,MSCI,0,0.0
+Stock Splits,MSFT,0,0.0
+Stock Splits,MSI,0,0.0
+Stock Splits,MTB,0,0.0
+Stock Splits,MTD,0,0.0
+Stock Splits,MU,0,0.0
+Stock Splits,NCLH,0,0.0
+Stock Splits,NDAQ,0,0.0
+Stock Splits,NDSN,0,0.0
+Stock Splits,NEE,0,0.0
+Stock Splits,NEM,0,0.0
+Stock Splits,NFLX,0,0.0
+Stock Splits,NI,0,0.0
+Stock Splits,NKE,0,0.0
+Stock Splits,NOC,0,0.0
+Stock Splits,NOW,0,0.0
+Stock Splits,NRG,0,0.0
+Stock Splits,NSC,0,0.0
+Stock Splits,NTAP,0,0.0
+Stock Splits,NTRS,0,0.0
+Stock Splits,NUE,0,0.0
+Stock Splits,NVDA,0,0.0
+Stock Splits,NVR,0,0.0
+Stock Splits,NWS,0,0.0
+Stock Splits,NWSA,0,0.0
+Stock Splits,NXPI,0,0.0
+Stock Splits,O,0,0.0
+Stock Splits,ODFL,0,0.0
+Stock Splits,OKE,0,0.0
+Stock Splits,OKTA,0,0.0
+Stock Splits,OMC,0,0.0
+Stock Splits,ON,0,0.0
+Stock Splits,ORCL,0,0.0
+Stock Splits,ORLY,0,0.0
+Stock Splits,OTIS,0,0.0
+Stock Splits,OXY,0,0.0
+Stock Splits,P,0,0.0
+Stock Splits,PANW,0,0.0
+Stock Splits,PAYX,0,0.0
+Stock Splits,PCAR,0,0.0
+Stock Splits,PCG,0,0.0
+Stock Splits,PEG,0,0.0
+Stock Splits,PEP,0,0.0
+Stock Splits,PFE,0,0.0
+Stock Splits,PFG,0,0.0
+Stock Splits,PG,0,0.0
+Stock Splits,PGR,0,0.0
+Stock Splits,PH,0,0.0
+Stock Splits,PHM,0,0.0
+Stock Splits,PKG,0,0.0
+Stock Splits,PLD,0,0.0
+Stock Splits,PLTR,0,0.0
+Stock Splits,PM,0,0.0
+Stock Splits,PNC,0,0.0
+Stock Splits,PNR,0,0.0
+Stock Splits,PNW,0,0.0
+Stock Splits,PODD,0,0.0
+Stock Splits,PPG,0,0.0
+Stock Splits,PPL,0,0.0
+Stock Splits,PRU,0,0.0
+Stock Splits,PSA,0,0.0
+Stock Splits,PSX,0,0.0
+Stock Splits,PTC,0,0.0
+Stock Splits,PWR,0,0.0
+Stock Splits,PYPL,0,0.0
+Stock Splits,QCOM,0,0.0
+Stock Splits,RCL,0,0.0
+Stock Splits,RDDT,808,80.4
+Stock Splits,REG,0,0.0
+Stock Splits,REGN,0,0.0
+Stock Splits,RF,0,0.0
+Stock Splits,RJF,0,0.0
+Stock Splits,RL,0,0.0
+Stock Splits,RMD,0,0.0
+Stock Splits,ROK,0,0.0
+Stock Splits,ROL,0,0.0
+Stock Splits,ROP,0,0.0
+Stock Splits,ROST,0,0.0
+Stock Splits,RSG,0,0.0
+Stock Splits,RTX,0,0.0
+Stock Splits,RVTY,0,0.0
+Stock Splits,SBAC,0,0.0
+Stock Splits,SBUX,0,0.0
+Stock Splits,SCHW,0,0.0
+Stock Splits,SHW,0,0.0
+Stock Splits,SJM,0,0.0
+Stock Splits,SKYD,0,0.0
+Stock Splits,SLB,0,0.0
+Stock Splits,SMCI,0,0.0
+Stock Splits,SNA,0,0.0
+Stock Splits,SNPS,0,0.0
+Stock Splits,SO,0,0.0
+Stock Splits,SOLV,811,80.7
+Stock Splits,SPG,0,0.0
+Stock Splits,SPGI,0,0.0
+Stock Splits,SRE,0,0.0
+Stock Splits,STE,0,0.0
+Stock Splits,STLD,0,0.0
+Stock Splits,STT,0,0.0
+Stock Splits,STX,0,0.0
+Stock Splits,STZ,0,0.0
+Stock Splits,SW,0,0.0
+Stock Splits,SWK,0,0.0
+Stock Splits,SWKS,0,0.0
+Stock Splits,SYF,0,0.0
+Stock Splits,SYK,0,0.0
+Stock Splits,SYY,0,0.0
+Stock Splits,T,0,0.0
+Stock Splits,TDG,0,0.0
+Stock Splits,TDY,0,0.0
+Stock Splits,TECH,0,0.0
+Stock Splits,TEL,0,0.0
+Stock Splits,TER,0,0.0
+Stock Splits,TFC,0,0.0
+Stock Splits,TGT,0,0.0
+Stock Splits,TJX,0,0.0
+Stock Splits,TKO,0,0.0
+Stock Splits,TMO,0,0.0
+Stock Splits,TMUS,0,0.0
+Stock Splits,TPL,0,0.0
+Stock Splits,TPR,0,0.0
+Stock Splits,TRGP,0,0.0
+Stock Splits,TRMB,0,0.0
+Stock Splits,TROW,0,0.0
+Stock Splits,TRV,0,0.0
+Stock Splits,TSCO,0,0.0
+Stock Splits,TSLA,0,0.0
+Stock Splits,TSN,0,0.0
+Stock Splits,TT,0,0.0
+Stock Splits,TTWO,0,0.0
+Stock Splits,TWLO,0,0.0
+Stock Splits,TXN,0,0.0
+Stock Splits,TXT,0,0.0
+Stock Splits,TYL,0,0.0
+Stock Splits,UAL,0,0.0
+Stock Splits,UBER,0,0.0
+Stock Splits,UDR,0,0.0
+Stock Splits,UHS,0,0.0
+Stock Splits,ULTA,0,0.0
+Stock Splits,UNH,0,0.0
+Stock Splits,UNP,0,0.0
+Stock Splits,UPS,0,0.0
+Stock Splits,URI,0,0.0
+Stock Splits,USB,0,0.0
+Stock Splits,V,0,0.0
+Stock Splits,VEEV,0,0.0
+Stock Splits,VICI,0,0.0
+Stock Splits,VLO,0,0.0
+Stock Splits,VLTO,692,68.86
+Stock Splits,VMC,0,0.0
+Stock Splits,VMRK,0,0.0
+Stock Splits,VRSK,0,0.0
+Stock Splits,VRSN,0,0.0
+Stock Splits,VRT,0,0.0
+Stock Splits,VRTX,0,0.0
+Stock Splits,VST,0,0.0
+Stock Splits,VTR,0,0.0
+Stock Splits,VTRS,0,0.0
+Stock Splits,VZ,0,0.0
+Stock Splits,WAB,0,0.0
+Stock Splits,WAT,0,0.0
+Stock Splits,WDAY,0,0.0
+Stock Splits,WDC,0,0.0
+Stock Splits,WEC,0,0.0
+Stock Splits,WELL,0,0.0
+Stock Splits,WFC,0,0.0
+Stock Splits,WM,0,0.0
+Stock Splits,WMB,0,0.0
+Stock Splits,WMT,0,0.0
+Stock Splits,WRB,0,0.0
+Stock Splits,WSM,0,0.0
+Stock Splits,WST,0,0.0
+Stock Splits,WTW,0,0.0
+Stock Splits,WY,0,0.0
+Stock Splits,WYNN,0,0.0
+Stock Splits,XEL,0,0.0
+Stock Splits,XOM,0,0.0
+Stock Splits,XYL,0,0.0
+Stock Splits,XYZ,0,0.0
+Stock Splits,YUM,0,0.0
+Stock Splits,ZBH,0,0.0
+Stock Splits,ZBRA,0,0.0
+Stock Splits,ZTS,0,0.0
+Volume,A,0,0.0
+Volume,AAPL,0,0.0
+Volume,ABBV,0,0.0
+Volume,ABNB,0,0.0
+Volume,ABT,0,0.0
+Volume,ACGL,0,0.0
+Volume,ACN,0,0.0
+Volume,ADBE,0,0.0
+Volume,ADI,0,0.0
+Volume,ADM,0,0.0
+Volume,ADP,0,0.0
+Volume,ADSK,0,0.0
+Volume,AEE,0,0.0
+Volume,AEP,0,0.0
+Volume,AES,0,0.0
+Volume,AFL,0,0.0
+Volume,AIG,0,0.0
+Volume,AIZ,0,0.0
+Volume,AJG,0,0.0
+Volume,AKAM,0,0.0
+Volume,ALB,0,0.0
+Volume,ALGN,0,0.0
+Volume,ALL,0,0.0
+Volume,ALLE,0,0.0
+Volume,AMAT,0,0.0
+Volume,AMCR,0,0.0
+Volume,AMD,0,0.0
+Volume,AME,0,0.0
+Volume,AMGN,0,0.0
+Volume,AMP,0,0.0
+Volume,AMT,0,0.0
+Volume,AMZN,0,0.0
+Volume,ANET,0,0.0
+Volume,AON,0,0.0
+Volume,AOS,0,0.0
+Volume,APA,0,0.0
+Volume,APD,0,0.0
+Volume,APH,0,0.0
+Volume,APO,0,0.0
+Volume,APP,70,6.97
+Volume,APTV,0,0.0
+Volume,ARE,0,0.0
+Volume,ARES,0,0.0
+Volume,ATO,0,0.0
+Volume,AVGO,0,0.0
+Volume,AVY,0,0.0
+Volume,AWK,0,0.0
+Volume,AXON,0,0.0
+Volume,AXP,0,0.0
+Volume,AZO,0,0.0
+Volume,BA,0,0.0
+Volume,BAC,0,0.0
+Volume,BALL,0,0.0
+Volume,BAX,0,0.0
+Volume,BBY,0,0.0
+Volume,BDX,0,0.0
+Volume,BE,0,0.0
+Volume,BEN,0,0.0
+Volume,BF-B,0,0.0
+Volume,BG,0,0.0
+Volume,BIIB,0,0.0
+Volume,BKNG,0,0.0
+Volume,BKR,0,0.0
+Volume,BLK,0,0.0
+Volume,BMY,0,0.0
+Volume,BNY,0,0.0
+Volume,BR,0,0.0
+Volume,BRK-B,0,0.0
+Volume,BRO,0,0.0
+Volume,BSX,0,0.0
+Volume,BX,0,0.0
+Volume,BXP,0,0.0
+Volume,C,0,0.0
+Volume,CAH,0,0.0
+Volume,CARR,0,0.0
+Volume,CASY,0,0.0
+Volume,CAT,0,0.0
+Volume,CB,0,0.0
+Volume,CBOE,0,0.0
+Volume,CBRE,0,0.0
+Volume,CCI,0,0.0
+Volume,CCL,0,0.0
+Volume,CDNS,0,0.0
+Volume,CDW,0,0.0
+Volume,CEG,263,26.17
+Volume,CF,0,0.0
+Volume,CFG,0,0.0
+Volume,CHD,0,0.0
+Volume,CHRW,0,0.0
+Volume,CHTR,0,0.0
+Volume,CI,0,0.0
+Volume,CIEN,0,0.0
+Volume,CINF,0,0.0
+Volume,CL,0,0.0
+Volume,CLX,0,0.0
+Volume,CMCSA,0,0.0
+Volume,CME,0,0.0
+Volume,CMG,0,0.0
+Volume,CMI,0,0.0
+Volume,CMS,0,0.0
+Volume,CNC,0,0.0
+Volume,CNP,0,0.0
+Volume,COF,0,0.0
+Volume,COHR,0,0.0
+Volume,COIN,69,6.87
+Volume,COO,0,0.0
+Volume,COP,0,0.0
+Volume,COR,0,0.0
+Volume,COST,0,0.0
+Volume,CPAY,0,0.0
+Volume,CPRT,0,0.0
+Volume,CPT,0,0.0
+Volume,CRH,0,0.0
+Volume,CRL,0,0.0
+Volume,CRM,0,0.0
+Volume,CRWD,0,0.0
+Volume,CSCO,0,0.0
+Volume,CSGP,0,0.0
+Volume,CSX,0,0.0
+Volume,CTAS,0,0.0
+Volume,CTSH,0,0.0
+Volume,CVNA,0,0.0
+Volume,CVS,0,0.0
+Volume,CVX,0,0.0
+Volume,D,0,0.0
+Volume,DAL,0,0.0
+Volume,DASH,0,0.0
+Volume,DD,0,0.0
+Volume,DDOG,0,0.0
+Volume,DE,0,0.0
+Volume,DECK,0,0.0
+Volume,DELL,0,0.0
+Volume,DG,0,0.0
+Volume,DGX,0,0.0
+Volume,DHI,0,0.0
+Volume,DHR,0,0.0
+Volume,DIS,0,0.0
+Volume,DLR,0,0.0
+Volume,DLTR,0,0.0
+Volume,DOC,0,0.0
+Volume,DOV,0,0.0
+Volume,DOW,0,0.0
+Volume,DPZ,0,0.0
+Volume,DRI,0,0.0
+Volume,DTE,0,0.0
+Volume,DUK,0,0.0
+Volume,DVA,0,0.0
+Volume,DVN,0,0.0
+Volume,DXCM,0,0.0
+Volume,EBAY,0,0.0
+Volume,ECHO,0,0.0
+Volume,ECL,0,0.0
+Volume,ED,0,0.0
+Volume,EFX,0,0.0
+Volume,EG,0,0.0
+Volume,EIX,0,0.0
+Volume,EL,0,0.0
+Volume,ELV,0,0.0
+Volume,EME,0,0.0
+Volume,EMR,0,0.0
+Volume,EOG,0,0.0
+Volume,EQIX,0,0.0
+Volume,EQT,0,0.0
+Volume,ERIE,0,0.0
+Volume,ES,0,0.0
+Volume,ESS,0,0.0
+Volume,ETN,0,0.0
+Volume,ETR,0,0.0
+Volume,EVRG,0,0.0
+Volume,EW,0,0.0
+Volume,EXC,0,0.0
+Volume,EXE,26,2.59
+Volume,EXPD,0,0.0
+Volume,EXPE,0,0.0
+Volume,EXR,0,0.0
+Volume,F,0,0.0
+Volume,FANG,0,0.0
+Volume,FAST,0,0.0
+Volume,FCX,0,0.0
+Volume,FDS,0,0.0
+Volume,FDX,0,0.0
+Volume,FDXF,1005,100.0
+Volume,FE,0,0.0
+Volume,FERG,0,0.0
+Volume,FFIV,0,0.0
+Volume,FICO,0,0.0
+Volume,FIS,0,0.0
+Volume,FISV,0,0.0
+Volume,FITB,0,0.0
+Volume,FIX,0,0.0
+Volume,FLEX,0,0.0
+Volume,FOX,0,0.0
+Volume,FOXA,0,0.0
+Volume,FRT,0,0.0
+Volume,FSLR,0,0.0
+Volume,FTNT,0,0.0
+Volume,FTV,0,0.0
+Volume,GD,0,0.0
+Volume,GDDY,0,0.0
+Volume,GE,0,0.0
+Volume,GEHC,492,48.96
+Volume,GEN,0,0.0
+Volume,GEV,812,80.8
+Volume,GILD,0,0.0
+Volume,GIS,0,0.0
+Volume,GL,0,0.0
+Volume,GLW,0,0.0
+Volume,GM,0,0.0
+Volume,GNRC,0,0.0
+Volume,GOOG,0,0.0
+Volume,GOOGL,0,0.0
+Volume,GPC,0,0.0
+Volume,GPN,0,0.0
+Volume,GRMN,0,0.0
+Volume,GS,0,0.0
+Volume,GWW,0,0.0
+Volume,HAL,0,0.0
+Volume,HAS,0,0.0
+Volume,HBAN,0,0.0
+Volume,HCA,0,0.0
+Volume,HD,0,0.0
+Volume,HIG,0,0.0
+Volume,HII,0,0.0
+Volume,HLT,0,0.0
+Volume,HON,0,0.0
+Volume,HONA,1005,100.0
+Volume,HOOD,143,14.23
+Volume,HPE,0,0.0
+Volume,HPQ,0,0.0
+Volume,HRL,0,0.0
+Volume,HSIC,0,0.0
+Volume,HST,0,0.0
+Volume,HSY,0,0.0
+Volume,HUBB,0,0.0
+Volume,HUM,0,0.0
+Volume,HWM,0,0.0
+Volume,IBKR,0,0.0
+Volume,IBM,0,0.0
+Volume,ICE,0,0.0
+Volume,IDXX,0,0.0
+Volume,IEX,0,0.0
+Volume,IFF,0,0.0
+Volume,ILMN,0,0.0
+Volume,INCY,0,0.0
+Volume,INTC,0,0.0
+Volume,INTU,0,0.0
+Volume,INVH,0,0.0
+Volume,IP,0,0.0
+Volume,IQV,0,0.0
+Volume,IR,0,0.0
+Volume,IRM,0,0.0
+Volume,ISRG,0,0.0
+Volume,IT,0,0.0
+Volume,ITW,0,0.0
+Volume,IVZ,0,0.0
+Volume,J,0,0.0
+Volume,JBHT,0,0.0
+Volume,JBL,0,0.0
+Volume,JCI,0,0.0
+Volume,JKHY,0,0.0
+Volume,JNJ,0,0.0
+Volume,JPM,0,0.0
+Volume,KDP,0,0.0
+Volume,KEY,0,0.0
+Volume,KEYS,0,0.0
+Volume,KHC,0,0.0
+Volume,KIM,0,0.0
+Volume,KKR,0,0.0
+Volume,KLAC,0,0.0
+Volume,KMB,0,0.0
+Volume,KMI,0,0.0
+Volume,KO,0,0.0
+Volume,KR,0,0.0
+Volume,L,0,0.0
+Volume,LDOS,0,0.0
+Volume,LEN,0,0.0
+Volume,LH,0,0.0
+Volume,LHX,0,0.0
+Volume,LII,0,0.0
+Volume,LIN,0,0.0
+Volume,LITE,0,0.0
+Volume,LLY,0,0.0
+Volume,LMT,0,0.0
+Volume,LNT,0,0.0
+Volume,LOW,0,0.0
+Volume,LRCX,0,0.0
+Volume,LULU,0,0.0
+Volume,LUV,0,0.0
+Volume,LVS,0,0.0
+Volume,LYB,0,0.0
+Volume,LYV,0,0.0
+Volume,MA,0,0.0
+Volume,MAA,0,0.0
+Volume,MAR,0,0.0
+Volume,MAS,0,0.0
+Volume,MCD,0,0.0
+Volume,MCHP,0,0.0
+Volume,MCK,0,0.0
+Volume,MCO,0,0.0
+Volume,MDLZ,0,0.0
+Volume,MDT,0,0.0
+Volume,MET,0,0.0
+Volume,META,0,0.0
+Volume,MGM,0,0.0
+Volume,MKC,0,0.0
+Volume,MLM,0,0.0
+Volume,MMM,0,0.0
+Volume,MNST,0,0.0
+Volume,MO,0,0.0
+Volume,MOS,0,0.0
+Volume,MPC,0,0.0
+Volume,MPWR,0,0.0
+Volume,MRK,0,0.0
+Volume,MRNA,0,0.0
+Volume,MRSH,0,0.0
+Volume,MRVL,0,0.0
+Volume,MS,0,0.0
+Volume,MSCI,0,0.0
+Volume,MSFT,0,0.0
+Volume,MSI,0,0.0
+Volume,MTB,0,0.0
+Volume,MTD,0,0.0
+Volume,MU,0,0.0
+Volume,NCLH,0,0.0
+Volume,NDAQ,0,0.0
+Volume,NDSN,0,0.0
+Volume,NEE,0,0.0
+Volume,NEM,0,0.0
+Volume,NFLX,0,0.0
+Volume,NI,0,0.0
+Volume,NKE,0,0.0
+Volume,NOC,0,0.0
+Volume,NOW,0,0.0
+Volume,NRG,0,0.0
+Volume,NSC,0,0.0
+Volume,NTAP,0,0.0
+Volume,NTRS,0,0.0
+Volume,NUE,0,0.0
+Volume,NVDA,0,0.0
+Volume,NVR,0,0.0
+Volume,NWS,0,0.0
+Volume,NWSA,0,0.0
+Volume,NXPI,0,0.0
+Volume,O,0,0.0
+Volume,ODFL,0,0.0
+Volume,OKE,0,0.0
+Volume,OKTA,0,0.0
+Volume,OMC,0,0.0
+Volume,ON,0,0.0
+Volume,ORCL,0,0.0
+Volume,ORLY,0,0.0
+Volume,OTIS,0,0.0
+Volume,OXY,0,0.0
+Volume,P,0,0.0
+Volume,PANW,0,0.0
+Volume,PAYX,0,0.0
+Volume,PCAR,0,0.0
+Volume,PCG,0,0.0
+Volume,PEG,0,0.0
+Volume,PEP,0,0.0
+Volume,PFE,0,0.0
+Volume,PFG,0,0.0
+Volume,PG,0,0.0
+Volume,PGR,0,0.0
+Volume,PH,0,0.0
+Volume,PHM,0,0.0
+Volume,PKG,0,0.0
+Volume,PLD,0,0.0
+Volume,PLTR,0,0.0
+Volume,PM,0,0.0
+Volume,PNC,0,0.0
+Volume,PNR,0,0.0
+Volume,PNW,0,0.0
+Volume,PODD,0,0.0
+Volume,PPG,0,0.0
+Volume,PPL,0,0.0
+Volume,PRU,0,0.0
+Volume,PSA,0,0.0
+Volume,PSX,0,0.0
+Volume,PTC,0,0.0
+Volume,PWR,0,0.0
+Volume,PYPL,0,0.0
+Volume,Q,1005,100.0
+Volume,QCOM,0,0.0
+Volume,RCL,0,0.0
+Volume,RDDT,808,80.4
+Volume,REG,0,0.0
+Volume,REGN,0,0.0
+Volume,RF,0,0.0
+Volume,RJF,0,0.0
+Volume,RL,0,0.0
+Volume,RMD,0,0.0
+Volume,ROK,0,0.0
+Volume,ROL,0,0.0
+Volume,ROP,0,0.0
+Volume,ROST,0,0.0
+Volume,RSG,0,0.0
+Volume,RTX,0,0.0
+Volume,RVTY,0,0.0
+Volume,SBAC,0,0.0
+Volume,SBUX,0,0.0
+Volume,SCHW,0,0.0
+Volume,SHW,0,0.0
+Volume,SJM,0,0.0
+Volume,SKYD,0,0.0
+Volume,SLB,0,0.0
+Volume,SMCI,0,0.0
+Volume,SNA,0,0.0
+Volume,SNDK,1005,100.0
+Volume,SNPS,0,0.0
+Volume,SO,0,0.0
+Volume,SOLV,811,80.7
+Volume,SPG,0,0.0
+Volume,SPGI,0,0.0
+Volume,SRE,0,0.0
+Volume,STE,0,0.0
+Volume,STLD,0,0.0
+Volume,STT,0,0.0
+Volume,STX,0,0.0
+Volume,STZ,0,0.0
+Volume,SW,0,0.0
+Volume,SWK,0,0.0
+Volume,SWKS,0,0.0
+Volume,SYF,0,0.0
+Volume,SYK,0,0.0
+Volume,SYY,0,0.0
+Volume,T,0,0.0
+Volume,TDG,0,0.0
+Volume,TDY,0,0.0
+Volume,TECH,0,0.0
+Volume,TEL,0,0.0
+Volume,TER,0,0.0
+Volume,TFC,0,0.0
+Volume,TGT,0,0.0
+Volume,TJX,0,0.0
+Volume,TKO,0,0.0
+Volume,TMO,0,0.0
+Volume,TMUS,0,0.0
+Volume,TPL,0,0.0
+Volume,TPR,0,0.0
+Volume,TRGP,0,0.0
+Volume,TRMB,0,0.0
+Volume,TROW,0,0.0
+Volume,TRV,0,0.0
+Volume,TSCO,0,0.0
+Volume,TSLA,0,0.0
+Volume,TSN,0,0.0
+Volume,TT,0,0.0
+Volume,TTWO,0,0.0
+Volume,TWLO,0,0.0
+Volume,TXN,0,0.0
+Volume,TXT,0,0.0
+Volume,TYL,0,0.0
+Volume,UAL,0,0.0
+Volume,UBER,0,0.0
+Volume,UDR,0,0.0
+Volume,UHS,0,0.0
+Volume,ULTA,0,0.0
+Volume,UNH,0,0.0
+Volume,UNP,0,0.0
+Volume,UPS,0,0.0
+Volume,URI,0,0.0
+Volume,USB,0,0.0
+Volume,V,0,0.0
+Volume,VEEV,0,0.0
+Volume,VICI,0,0.0
+Volume,VLO,0,0.0
+Volume,VLTO,692,68.86
+Volume,VMC,0,0.0
+Volume,VMRK,0,0.0
+Volume,VRSK,0,0.0
+Volume,VRSN,0,0.0
+Volume,VRT,0,0.0
+Volume,VRTX,0,0.0
+Volume,VST,0,0.0
+Volume,VTR,0,0.0
+Volume,VTRS,0,0.0
+Volume,VYLR,1005,100.0
+Volume,VZ,0,0.0
+Volume,WAB,0,0.0
+Volume,WAT,0,0.0
+Volume,WDAY,0,0.0
+Volume,WDC,0,0.0
+Volume,WEC,0,0.0
+Volume,WELL,0,0.0
+Volume,WFC,0,0.0
+Volume,WM,0,0.0
+Volume,WMB,0,0.0
+Volume,WMT,0,0.0
+Volume,WRB,0,0.0
+Volume,WSM,0,0.0
+Volume,WST,0,0.0
+Volume,WTW,0,0.0
+Volume,WY,0,0.0
+Volume,WYNN,0,0.0
+Volume,XEL,0,0.0
+Volume,XOM,0,0.0
+Volume,XYL,0,0.0
+Volume,XYZ,0,0.0
+Volume,YUM,0,0.0
+Volume,ZBH,0,0.0
+Volume,ZBRA,0,0.0
+Volume,ZTS,0,0.0
